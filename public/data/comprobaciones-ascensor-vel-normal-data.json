@@ -1,0 +1,4459 @@
+{
+  "comprobaciones": [
+    {
+      "id": 1,
+      "codigo": "1",
+      "nombre": "Hueco del ascensor",
+      "parentId": null,
+      "comprobacionesDetalle": [
+        {
+          "id": 1,
+          "codigo": "1.1",
+          "nombre": "Características y estado cerramiento hueco",
+          "comprobacionesId": 1,
+          "defectosDetalle": [
+            {
+              "id": 1,
+              "defecto": "1.1.1 Características y estado de cerramientos del hueco no reglamentarios (especificar) (L)"
+            },
+            {
+              "id": 2,
+              "defecto": "1.1.2 Características y estado de cerramientos del hueco no reglamentarios (especificar) (G)"
+            },
+            {
+              "id": 3,
+              "defecto": "1.1.3 Características y estado de cerramientos del hueco no reglamentarios (especificar) (M)"
+              
+            },
+            {
+              "id": 4,
+              "defecto": "1.1.4 Aberturas o agujeros peligrosos en el cerramiento del hueco (G)"
+            },
+            {
+              "id": 5,
+              "defecto": "1.1.5 Resistencia de las paredes del cerramiento del hueco insuficiente (G)" 
+            },
+            {
+              "id": 6,
+              "defecto": "1.1.6 Aristas peligrosas en el cerramiento del hueco (G)" 
+            },
+            {
+              "id": 7,
+              "defecto": "1.1.7 Aberturas en pared del hueco por aplicación de la Norma UNE-EN 81-21 no cumplen con la Norma UNE-EN ISO 13857 (G)" 
+            },
+            {
+              "id": 8,
+              "defecto": "1.1.8 Dispositivo de bloqueo de puerta de rellano por aplicación de la Norma UNE-EN 81-21 no protegido contra posible manipulación (G)" 
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "nombre": "Existencia y características aberturas y sus dispositivos de cierre y seguridad",
+          "codigo": "1.2",
+          "comprobacionesId": 1,
+          "defectosDetalle": [
+            {
+              "id": 9,
+              "defecto": "1.2.1 Puertas/trampillas y aberturas de hueco: no reglamentarias (G)" 
+            },
+            {
+              "id": 10,
+              "defecto": "1.2.2 Puertas/trampillas y aberturas de hueco: no reglamentarias (M)" 
+            },
+            {
+              "id": 11,
+              "defecto": "1.2.3 Puertas/trampillas y aberturas de hueco: inexistentes siendo exigidas (G)" 
+            },
+            {
+              "id": 12,
+              "defecto": "1.2.4 Puertas/trampillas y aberturas de hueco: inexistentes siendo exigidas (M)" 
+            },
+            {
+              "id": 13,
+              "defecto": "1.2.5 No existen o no funcionan los dispositivos eléctricos de seguridad de apertura en puertas/trampillas del cerramiento del hueco (G)" 
+            },
+            {
+              "id": 14,
+              "defecto": "1.2.6 No existen o no funcionan los dispositivos eléctricos de seguridad de apertura en puertas/trampillas del cerramiento del hueco (M)" 
+            },
+            {
+              "id": 15,
+              "defecto": "1.2.7 Cerraduras no reglamentarias en puertas/trampillas del hueco (G)" 
+            },
+            {
+              "id": 16,
+              "defecto": "1.2.8 No existe o no es legible rótulo señalización del ascensor en puerta inspección foso y prohibición acceso a personas ajenas al servicio (especificar) (L)" 
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "nombre": "Estado conjunto puerta de piso pared frente entradas cabina",
+          "codigo": "1.3",
+          "comprobacionesId": 1,
+          "defectosDetalle": [
+            {
+              "id": 17,
+              "defecto": "1.3.1 Conjunto de paredes y puertas de piso frente entradas a cabina, no reglamentario (L)" 
+            },
+            {
+              "id": 18,
+              "defecto": "1.3.2 Conjunto de paredes y puertas de piso frente entradas a cabina, no reglamentario (G)" 
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "nombre": "Huecos encima de lugares accesibles: pilares en suelo firme bajo los amortiguadores o paracaídas en contrapeso",
+          "codigo": "1.4",
+          "comprobacionesId": 1,
+          "defectosDetalle": [
+            {
+              "id": 19,
+              "defecto": "1.4.1 Contrapeso sobre locales accesibles, sin paracaídas o sin pilar (especificar) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "nombre": "Pantalla en foso protección contrapeso/masa equilibrado",
+          "codigo": "1.5",
+          "comprobacionesId": 1,
+          "defectosDetalle": [
+            {
+              "id": 20,
+              "defecto": "1.5.1 No existe aviso sobre la pantalla de contrapeso, es ilegible, su ubicación es inadecuada, o información insuficiente (especificar) (L)" 
+            },
+            {
+              "id": 21,
+              "defecto": "1.5.2 No existe aviso sobre la pantalla de contrapeso, es ilegible, su ubicación es inadecuada, o información insuficiente (especificar) (G)" 
+            },
+            {
+              "id": 22,
+              "defecto": "1.5.3 Distancia libre medida entre amortiguador y bastidor de contrapeso supera el máximo indicado en el aviso (G)" 
+            },
+            {
+              "id": 23,
+              "defecto": "1.5.4 No existe pantalla de protección del contrapeso en foso. (G)" 
+            },
+            {
+              "id": 24,
+              "defecto": "1.5.5 No es reglamentaria la pantalla de protección del contrapeso en foso. (G)" 
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "nombre": "Separación entre partes móviles, para huecos conteniendo varios ascensores",
+          "codigo": "1.6",
+          "comprobacionesId": 1,
+          "defectosDetalle": [
+            {
+              "id": 25,
+              "defecto": "1.6.1 Varios ascensores en un mismo hueco con protección: inexistente (G)" 
+            },
+            {
+              "id": 26,
+              "defecto": "1.6.2 Varios ascensores en un mismo hueco con protección: de características no reglamentarias (L)" 
+            },
+            {
+              "id": 27,
+              "defecto": "1.6.3 No se cumplen las distancias y separaciones en huecos con varios ascensores con espacios reducidos, requeridas por aplicación de la Norma UNE-EN 81-21 (especificar) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "nombre": "Filtraciones de agua y/o humedad en foso",
+          "codigo": "1.7",
+          "comprobacionesId": 1,
+          "defectosDetalle": [
+            {
+              "id": 28,
+              "defecto": "1.7.1 Filtraciones de agua/Humedades en foso/hueco (especificar) (L)" 
+            },
+            {
+              "id": 29,
+              "defecto": "1.7.2 Filtraciones de agua/Humedades en foso/hueco (especificar) (G)" 
+            },
+            {
+              "id": 30,
+              "defecto": "1.7.3 El foso no es impermeable o capaz de retener el vertido de fluidos en ascensores hidráulicos. (L)" 
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "nombre": "Elementos ajenos en hueco",
+          "codigo": "1.8",
+          "comprobacionesId": 1,
+          "defectosDetalle": [
+            {
+              "id": 31,
+              "defecto": "1.8.1 Existencia en el hueco de elementos ajenos al servicio del ascensor (especificar) (L)" 
+            },
+            {
+              "id": 32,
+              "defecto": "1.8.2 Existencia en el hueco de elementos ajenos al servicio del ascensor (especificar) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "nombre": "Interruptores parada e iluminación y toma de corriente en foso y en su caso de botonera de inspección",
+          "codigo": "1.9",
+          "comprobacionesId": 1,
+          "defectosDetalle": [
+            {
+              "id": 33,
+              "defecto": "1.9.1 Interruptor(es) de parada de emergencia en foso inexistente, no reglamentario o no accesible (G)" 
+            },
+            {
+              "id": 34,
+              "defecto": "1.9.2 No existe o no es reglamentaria la toma de corriente en foso (G)" 
+            },
+            {
+              "id": 35,
+              "defecto": "1.9.3 No existe o no es reglamentario el interruptor de alumbrado en foso (G)" 
+            },
+            {
+              "id": 36,
+              "defecto": "1.9.4 No existe o no es reglamentaria la botonera de inspección en foso (G)"
+            },
+            {
+              "id": 37,
+              "defecto": "1.9.5 Botonera de inspección en foso no accesible desde el refugio (G)"
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "nombre": "Medios permanentes acceso al foso sin riesgo",
+          "codigo": "1.10",
+          "comprobacionesId": 1,
+          "defectosDetalle": [
+            {
+              "id": 38,
+              "defecto": "1.10.1 No existen medios permanentes de acceso seguro al foso. (G)" 
+            },
+            {
+              "id": 39,
+              "defecto": "1.10.2 No existencia de puerta independiente de acceso al foso, con profundidad superiora 2,5 m (G)" 
+            },
+            {
+              "id": 40,
+              "defecto": "1.10.3 La escalera de acceso al foso no es reglamentaria o interfiere en el refugio de seguridad (especificar) (G)" 
+            },
+            {
+              "id": 41,
+              "defecto": "1.10.4 No existe/no funciona dispositivo(s) eléctrico(s)de seguridad de la escalera de acceso al foso en posición de uso (especificar) (G)" 
+            },
+            {
+              "id": 42,
+              "defecto": "1.10.5 Cerradura de puerta de piso que para acceso a foso desde la escalera no accesible o no dispone de dispositivo permanente para su desbloqueo desde el interior del hueco (especificar) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "nombre": "Iluminación en hueco y foso",
+          "codigo": "1.11",
+          "comprobacionesId": 1,
+          "defectosDetalle": [
+            {
+              "id": 43,
+              "defecto": "1.11.1 Iluminación del hueco insuficiente o disposición inadecuada (especificar) (L)" 
+            },
+            {
+              "id": 44,
+              "defecto": "1.11.2 Iluminación del hueco inexistente (G)" 
+            },
+            {
+              "id": 45,
+              "defecto": "1.11.3 Lámparas sin protección contra daños mecánicos (L)" 
+            },
+            {
+              "id": 46,
+              "defecto": "1.11.4 Lámparas sin protección contra daños mecánicos (G)" 
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "nombre": "Ventilación del hueco",
+          "codigo": "1.12",
+          "comprobacionesId": 1,
+          "defectosDetalle": [
+            {
+              "id": 47,
+              "defecto": "1.12.1 No existe ventilación de hueco (G)" 
+            },
+            {
+              "id": 48,
+              "defecto": "1.12.2 No es reglamentaria la ventilación y la evacuación de humos y gases (L)" 
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "nombre": "Recorridos libres de seguridad cabina y contrapeso",
+          "codigo": "1.13",
+          "comprobacionesId": 1,
+          "defectosDetalle": [
+            {
+              "id": 49,
+              "defecto": "1.13.1 Recorridos o espacios libres de seguridad en el hueco, no reglamentario o incumplimiento en las medidas complementarias autorizadas (especificar) (M)" 
+            },
+            {
+              "id": 50,
+              "defecto": "1.13.2 Carteles de aviso del tipo de refugio en la parte superior/inferior del hueco no existe(n), son ilegible(s), ubicación inadecuada (especificar) (G)" 
+            },
+            {
+              "id": 51,
+              "defecto": "1.13.3 No se cumplen particularidades para la instalación de ascensores con foso y/o huida reducida por aplicación de la Norma UNE-EN 81-21 (especificar) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "nombre": "Sistema petición de socorro en sitios con riesgo de atrapamiento personas dentro del hueco",
+          "codigo": "1.14",
+          "comprobacionesId": 1,
+          "defectosDetalle": [
+            {
+              "id": 52,
+              "defecto": "1.14.1 Sistema de alarma en foso o techo de cabina inexistente o inoperante (G)" 
+            },
+            {
+              "id": 53,
+              "defecto": "1.14.2 Sistema de alarma para personas atrapadas en el hueco no es accionable desde el/los espacio(s) de refugio (G)" 
+            },
+            {
+              "id": 54,
+              "defecto": "1.14.3 Sistema de alarma para personas atrapadas en el hueco no es conforme con la Norma UNE-EN 81-28 (G)" 
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "nombre": "Otros",
+          "codigo": "1.15",
+          "comprobacionesId": 1,
+          "defectosDetalle": [
+            {
+              "id": 55,
+              "defecto": "1.15.1 Otros (leves) (L)" 
+            },
+            {
+              "id": 56,
+              "defecto": "1.15.2 Otros (graves) (G)" 
+            },
+            {
+              "id": 57,
+              "defecto": "1.15.3 Otros (muy graves) (M)" 
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "Cuarto de máquinas y poleas",
+      "codigo": "2",
+      "parentId": null,
+      "comprobacionesDetalle": [
+        {
+          "id": 16,
+          "nombre": "Existencia, dimensiones y características constructivas. Uso exclusivo personal autorizado",
+          "codigo": "2.1",
+          "comprobacionesId": 2,
+          "defectosDetalle": [
+            {
+              "id": 58,
+              "defecto": "2.1.1 Cuarto de máquinas o de poleas no reservado solo a personal autorizado (G)" 
+            },
+            {
+              "id": 59,
+              "defecto": "2.1.2 Cuarto de máquinas o de poleas no cerrados totalmente (G)" 
+            },
+            {
+              "id": 60,
+              "defecto": "2.1.3 Resistencia de cerramientos del cuarto de máquinas o de poleas, inadecuada (L)" 
+            },
+            {
+              "id": 61,
+              "defecto": "2.1.4 Espacio insuficiente frente a cuadros eléctricos de maniobra (G)" 
+            },
+            {
+              "id": 62,
+              "defecto": "2.1.5 Superficie mínima insuficiente para mantenimiento, inspección o rescate junto a máquina (L)" 
+            },
+            {
+              "id": 63,
+              "defecto": "2.1.6 Superficie mínima insuficiente para mantenimiento, inspección o rescate junto a máquina (G)" 
+            },
+            {
+              "id": 64,
+              "defecto": "2.1.7 Anchura inadecuada en pasillos de acceso a espacios de seguridad en cuarto de máquinas/poleas (L)" 
+            },
+            {
+              "id": 65,
+              "defecto": "2.1.8 Altura libre de circulación y/o zonas de trabajo inadecuada (L)" 
+            },
+            {
+              "id": 66,
+              "defecto": "2.1.9 Faltan accesos o barandillas para protección de desniveles superiores a 0,5 m (L)" 
+            },
+            {
+              "id": 67,
+              "defecto": "2.1.10 Faltan accesos o barandillas para protección de desniveles superiores a 0,5 m (G)" 
+            },
+            {
+              "id": 68,
+              "defecto": "2.1.11 Canalizaciones hidráulicas y eléctricas hasta cuarto de máquinas no instaladas en conductos adecuados o con acoplamientos o empalmes en su interior (L)" 
+            },
+            {
+              "id": 69,
+              "defecto": "2.1.12 Canalizaciones hidráulicas y eléctricas hasta cuarto de máquinas no instaladas en conductos adecuados o con acoplamientos o empalmes en su interior (G)" 
+            },
+            {
+              "id": 70,
+              "defecto": "2.1.13 Suelo cuarto de máquinas/poleas no antideslizantes o en mal estado (especificar) (L)" 
+            },
+            {
+              "id": 71,
+              "defecto": "2.1.14 Suelo cuarto de máquinas/poleas no antideslizantes o en mal estado (especificar) (G)" 
+            },
+            {
+              "id": 72,
+              "defecto": "2.1.15 Acceso a tejado/otras dependencias se realizan a través del cuarto de máquinas/poleas (L)" 
+            },
+            {
+              "id": 73,
+              "defecto": "2.1.16 Falta de cobertura en canalizaciones o discontinuidades relevantes en el suelo del cuarto de máquinas (L)" 
+            },
+            {
+              "id": 74,
+              "defecto": "2.1.17 Falta de cobertura en canalizaciones o discontinuidades relevantes en el suelo del cuarto de máquinas (G)" 
+            },
+            {
+              "id": 75,
+              "defecto": "2.1.18 Altura libre en zona de trabajo insuficiente o no dispone de señalización de advertencia y material blando en el techo requerido por aplicación de la Norma UNE-EN 81-21 (especificar) (L)" 
+            }
+          ]
+        },
+        {
+          "id": 17,
+          "nombre": "Condiciones de los accesos (iluminación, paso por otros locales, seguridad...)",
+          "codigo": "2.2",
+          "comprobacionesId": 2,
+          "defectosDetalle": [
+            {
+              "id": 76,
+              "defecto": "2.2.1 Iluminación de accesos a cuarto de máquinas o de poleas insuficiente (especificar) (L)" 
+            },
+            {
+              "id": 77,
+              "defecto": "2.2.2 Dificultad en accesos a cuarto de máquinas o de poleas (G)" 
+            },
+            {
+              "id": 78,
+              "defecto": "2.2.3 Accesos a cuarto de máquinas o de poleas a través de locales privados, o acceso no garantizado en caso de ascensores conformes a Norma UNE-EN 81-20 (especificar) (G)" 
+            },
+            {
+              "id": 79,
+              "defecto": "2.2.4 Accesos a cuarto de máquinas o de poleas por escaleras o escalas: no adecuadas o inseguras (L)" 
+            },
+            {
+              "id": 80,
+              "defecto": "2.2.5 Accesos a cuarto de máquinas o de poleas por escaleras o escalas: no adecuadas o inseguras (G)" 
+            },
+            {
+              "id": 81,
+              "defecto": "2.2.6 Accesos a cuarto de máquinas o de poleas mediante pasillos inadecuados (L)" 
+            },
+            {
+              "id": 82,
+              "defecto": "2.2.7 El suelo de los accesos a cuarto de máquinas/poleas no es liso o no tiene la suficiente resistencia (L)" 
+            },
+            {
+              "id": 83,
+              "defecto": "2.2.8 Inexistencia acceso seguro (pasarelas y barandillas) a cuartos de máquinas/poleas situadas en azoteas inundadas de agua (L)" 
+            },
+            {
+              "id": 84,
+              "defecto": "2.2.9 Inexistencia acceso seguro (pasarelas y barandillas) a cuartos de máquinas/poleas situadas en azoteas inundadas de agua (G)" 
+            },
+            {
+              "id": 85,
+              "defecto": "2.2.10 Falta de asideros en la parte superior de escaleras inclinadas para acceso cuarto de máquina/poleas (L)" 
+            },
+            {
+              "id": 86,
+              "defecto": "2.2.11 Falta de asideros en la parte superior de escaleras inclinadas para acceso cuarto de máquina/poleas (G)" 
+            },
+            {
+              "id": 87,
+              "defecto": "2.2.12 Escaleras escamoteables acceso cuarto de máquina/poleas no fijadas a la pared (L)" 
+            },
+            {
+              "id": 88,
+              "defecto": "2.2.13 Escaleras escamoteables acceso cuarto de máquina/poleas no fijadas a la pared (G)" 
+            },
+            {
+              "id": 89,
+              "defecto": "2.2.14 Escaleras escamoteables acceso cuarto de máquina/poleas sin barandilla o sin resistencia adecuada (L)" 
+            },
+            {
+              "id": 90,
+              "defecto": "2.2.15 Escaleras escamoteables acceso cuarto de máquina/poleas sin barandilla o sin resistencia adecuada (G)" 
+            }
+          ]
+        },
+        {
+          "id": 18,
+          "nombre": "Existencia y características puertas o trampillas",
+          "codigo": "2.3",
+          "comprobacionesId": 2,
+          "defectosDetalle": [
+            {
+              "id": 91,
+              "defecto": "2.3.1 Características de puertas/trampillas de acceso a cuarto de máquinas/poleas (especificar: materiales y dimensiones, resistencia), no reglamentarias (L)" 
+            },
+            {
+              "id": 92,
+              "defecto": "2.3.2 Características de puertas/trampillas de acceso a cuarto de máquinas/poleas (especificar: materiales y dimensiones, resistencia), no reglamentarias (G)" 
+            },
+            {
+              "id": 93,
+              "defecto": "2.3.3 Puertas o trampillas de acceso al cuarto de máquinas/poleas con riesgos (especificar: puerta con apertura hacia el interior, trampilla con apertura hacia el exterior, trampilla sin protección contra caídas) (G)" 
+            },
+            {
+              "id": 94,
+              "defecto": "2.3.4 Dimensiones de puertas/trampillas de acceso a cuarto de máquinas/poleas insuficientes en aplicación de la Norma UNE-EN 81-21 (especificar) (L)" 
+            },
+            {
+              "id": 95,
+              "defecto": "2.3.5 Dimensiones de puertas/trampillas de acceso a cuarto de máquinas/poleas insuficientes en aplicación de la Norma UNE-EN 81-21 (especificar) (G)" 
+            },
+            {
+              "id": 96,
+              "defecto": "2.3.6 Falta de advertencias adecuadas en puertas/trampillas de acceso a cuarto de máquinas/poleas, requeridas en aplicación de UNE-EN 81-21 (especificar) (L)" 
+            }
+          ]
+        },
+        {
+          "id": 19,
+          "nombre": "Cerraduras de puertas o trampillas",
+          "codigo": "2.4",
+          "comprobacionesId": 2,
+          "defectosDetalle": [
+            {
+              "id": 97,
+              "defecto": "2.4.1 Cerradura de puertas/trampillas de acceso cuarto de máquinas/poleas, no reglamentaria (especificar) (L)" 
+            },
+            {
+              "id": 98,
+              "defecto": "2.4.2 Cerradura de puertas/trampillas de acceso cuarto de máquinas/poleas, no reglamentaria (especificar) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 20,
+          "nombre": "Rótulos en puertas o trampillas",
+          "codigo": "2.5",
+          "comprobacionesId": 2,
+          "defectosDetalle": [
+            {
+              "id": 99,
+              "defecto": "2.5.1 No existe o no es legible rótulo en puerta/trampilla de acceso a cuarto de máquinas/poleas (especificar) (L)" 
+            }
+          ]
+        },
+        {
+          "id": 21,
+          "nombre": "Soporte cargas en techo sala de máquinas y poleas",
+          "codigo": "2.6",
+          "comprobacionesId": 2,
+          "defectosDetalle": [
+            {
+              "id": 100,
+              "defecto": "2.6.1 Inexistencia o defecto en gancho para soporte de carga en techo cuarto de máquinas/poleas (L)" 
+            },
+            {
+              "id": 101,
+              "defecto": "2.6.2 Inexistencia o no legible cartel indicador de carga máx. en soporte techo cuarto de máquinas/poleas (L)" 
+            }
+          ]
+        },
+        {
+          "id": 22,
+          "nombre": "Dimensiones y protección aberturas losa sobre el hueco",
+          "codigo": "2.7",
+          "comprobacionesId": 2,
+          "defectosDetalle": [
+            {
+              "id": 102,
+              "defecto": "2.7.1 Características inadecuadas de aberturas y protecciones pasa - cables en losa del cuarto de máquinas/poleas (L)" 
+            }
+          ]
+        },
+        {
+          "id": 23,
+          "nombre": "Protección entrada humedad, polvo, lluvia y animales. Ventilación y temperatura",
+          "codigo": "2.8",
+          "comprobacionesId": 2,
+          "defectosDetalle": [
+            {
+              "id": 103,
+              "defecto": "2.8.1 Ventilación del cuarto de máquinas/poleas inexistente o inadecuada (L)" 
+            },
+            {
+              "id": 104,
+              "defecto": "2.8.2 Ventilación del cuarto de máquinas/poleas inexistente o inadecuada (G)" 
+            },
+            {
+              "id": 105,
+              "defecto": "2.8.3 Riesgo de polvo o falta de medio para control de temperaturas en cuarto de máquinas/poleas (especificar) (L)" 
+            },
+            {
+              "id": 106,
+              "defecto": "2.8.4 Riesgo de polvo o falta de medio para control de temperaturas en cuarto de máquinas/poleas (especificar) (G)" 
+            },
+            {
+              "id": 107,
+              "defecto": "2.8.5 Existencia de humedad/filtraciones en cuarto de máquinas/poleas (L)" 
+            },
+            {
+              "id": 108,
+              "defecto": "2.8.6 Existencia de humedad/filtraciones en cuarto de máquinas/poleas (G)" 
+            },
+            {
+              "id": 109,
+              "defecto": "2.8.7 El espacio donde se sitúa el grupo tractor no es impermeable o capaz de retener el vertido de fluidos en ascensores hidráulicos (L)" 
+            }
+          ]
+        },
+        {
+          "id": 24,
+          "nombre": "Iluminación",
+          "codigo": "2.9",
+          "comprobacionesId": 2,
+          "defectosDetalle": [
+            {
+              "id": 110,
+              "defecto": "2.9.1 Alumbrado del cuarto de máquinas/poleas: de características no adecuadas (L)" 
+            },
+            {
+              "id": 111,
+              "defecto": "2.9.2 Alumbrado del cuarto de máquinas/poleas: inexistente (G)" 
+            },
+            {
+              "id": 112,
+              "defecto": "2.9.3 Interruptor de alumbrado del cuarto de máquinas/poleas no accesibles desde la entrada al área de trabajo (L)" 
+            }
+          ]
+        },
+        {
+          "id": 25,
+          "nombre": "Toma de corriente",
+          "codigo": "2.10",
+          "comprobacionesId": 2,
+          "defectosDetalle": [
+            {
+              "id": 113,
+              "defecto": "2.10.1 Toma/s de corriente del cuarto de máquinas o de poleas: inexistente, en condiciones inadecuadas (L)" 
+            },
+            {
+              "id": 114,
+              "defecto": "2.10.2 Toma/s de corriente del cuarto de máquinas o de poleas: con riesgo eléctrico (especificar) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 26,
+          "nombre": "Inexistencia materiales y/o instalaciones ajenas",
+          "codigo": "2.11",
+          "comprobacionesId": 2,
+          "defectosDetalle": [
+            {
+              "id": 115,
+              "defecto": "2.11.1 Existencia de materiales ajenos almacenados en cuarto de máquinas/poleas (L)" 
+            },
+            {
+              "id": 116,
+              "defecto": "2.11.2 Existencia de materiales ajenos almacenados en cuarto de máquinas/poleas (G)" 
+            },
+            {
+              "id": 117,
+              "defecto": "2.11.3 Existencia de canalizaciones/instalaciones ajenas al servicio del ascensor en el cuarto de máquinas/poleas (G)" 
+            },
+            {
+              "id": 118,
+              "defecto": "2.11.4 Existencia de canalizaciones/instalaciones ajenas al servicio del ascensor en el cuarto de máquinas/poleas (M)" 
+            }
+          ]
+        },
+        {
+          "id": 27,
+          "nombre": "Sistemas rociadores. Funcionamiento en relación con el ascensor",
+          "codigo": "2.12",
+          "comprobacionesId": 2,
+          "defectosDetalle": [
+            {
+              "id": 119,
+              "defecto": "2.12.1 No se evidencia que el sistema de activación de los rociadores funcione solo si el ascensor está parado en planta y desconectado de sus fuentes de energía, conforme a la Norma UNE-EN 81-20 (G)" 
+            }
+          ]
+        },
+        {
+          "id": 28,
+          "nombre": "Interruptor parada emergencia en cuarto poleas",
+          "codigo": "2.13",
+          "comprobacionesId": 2,
+          "defectosDetalle": [
+            {
+              "id": 120,
+              "defecto": "2.13.1 No existe o no funciona el interruptor de parada de emergencia en cuarto de poleas (especificar) (L)" 
+            },
+            {
+              "id": 121,
+              "defecto": "2.13.2 El interruptor de parada de emergencia en cuarto de poleas no se halla correctamente ubicado (L)" 
+            }
+          ]
+        },
+        {
+          "id": 29,
+          "nombre": "Protección eléctrica adecuada al tipo de red eléctrica para cada ascensor en cuarto máquinas",
+          "codigo": "2.14",
+          "comprobacionesId": 2,
+          "defectosDetalle": [
+            {
+              "id": 122,
+              "defecto": "2.14.1 Magnetotérmico de fuerza/interruptor principal no bloqueable (L)" 
+            },
+            {
+              "id": 123,
+              "defecto": "2.14.2 Protecciones eléctricas no adecuadas/no funcionan correctamente (especificar) (G)" 
+            },
+            {
+              "id": 124,
+              "defecto": "2.14.3 No están identificados individualmente los cuadros eléctricos de cada ascensor en el cuarto de máquinas (L)" 
+            }
+            ,
+            {
+              "id": 125,
+              "defecto": "2.14.4 Protección diferencial no identificada y/o no accesible (especificar) (L)" 
+            }
+          ]
+        },
+        {
+          "id": 30,
+          "nombre": "Estado general equipo eléctrico ascensor en cuarto máquinas",
+          "codigo": "2.15",
+          "comprobacionesId": 2,
+          "defectosDetalle": [
+            {
+              "id": 126,
+              "defecto": "2.15.1 Partes en tensión no protegidas adecuadamente en (especificar) (G)" 
+            },
+            {
+              "id": 127,
+              "defecto": "2.15.2 Carece de puesta a tierra en: (especificar) (G)" 
+            },
+            {
+              "id": 128,
+              "defecto": "2.15.3 Inexistencia del dispositivo de protección por fallo o inversión de faseo existencia de situación peligrosa en caso de cambio de fase. (especificar) (G)" 
+            },
+            {
+              "id": 129,
+              "defecto": "2.15.4 Falta contactor de seguridad en motores de una velocidad (G)" 
+            },
+            {
+              "id": 130,
+              "defecto": "2.15.5 Fusibles/relés/contactores/cableado/ ...(especificar): deteriorados (L)" 
+            },
+            {
+              "id": 131,
+              "defecto": "2.15.6 Fusibles/relés/contactores/cableado/ ...(especificar): en mal estado (G)" 
+            },
+            {
+              "id": 132,
+              "defecto": "2.15.7 Sistema de fijación al equipo de la protección de seguridad no adecuado en ... (especificar elemento) (L)" 
+            }
+          ]
+        },
+        {
+          "id": 31,
+          "nombre": "Rótulos, indicaciones y dispositivos para paradas intempestivas y maniobras de emergencia en cuarto máquinas",
+          "codigo": "2.16",
+          "comprobacionesId": 2,
+          "defectosDetalle": [
+            {
+              "id": 133,
+              "defecto": "2.16.1 Indicaciones de rescate o salvamento en cuarto de máquinas inexistentes o incompletas (L)" 
+            },
+            {
+              "id": 134,
+              "defecto": "2.16.2 No existen o son ilegibles los rótulos/indicaciones de rescate o salvamento/llave de apertura de puertas de piso en cuarto de máquinas/indicaciones de subida y bajada de cabina en dispositivo de emergencia (especificar) (L)" 
+            },
+            {
+              "id": 135,
+              "defecto": "2.16.3 No existen o son ilegibles los rótulos/indicaciones de rescate o salvamento/llave de apertura de puertas de piso en cuarto de máquinas/indicaciones de subida y bajada de cabina en dispositivo de emergencia (especificar) (G)" 
+            },
+            {
+              "id": 136,
+              "defecto": "2.16.4 Inexistencia o mal estado de la información de uso y advertencias del dispositivo de desbloqueo manual del freno (UNE-EN 81-20) (especificar) (L)" 
+            },
+            {
+              "id": 137,
+              "defecto": "2.16.5 Inexistencia o mal estado de la información de uso y advertencias del dispositivo de desbloqueo manual del freno (UNE-EN 81-20) (especificar) (G)" 
+            },
+            {
+              "id": 138,
+              "defecto": "2.16.6 Inexistencia o mal estado de placas de peligro junto a dispositivos de emergencia manual en ascensores hidráulicos (L)" 
+            }
+          ]
+        },
+        {
+          "id": 32,
+          "nombre": "Otros defectos",
+          "codigo": "2.17",
+          "comprobacionesId": 2,
+          "defectosDetalle": [
+            {
+              "id": 139,
+              "defecto": "2.17.1 Otros (leves) (L)" 
+            },
+            {
+              "id": 140,
+              "defecto": "2.17.2 Otros (graves) (G)" 
+            },
+            {
+              "id": 141,
+              "defecto": "2.17.3 Otros (muy graves) (M)" 
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "nombre": "Puertas del piso",
+      "codigo": "3",
+      "parentId": null,
+      "comprobacionesDetalle": [
+        {
+          "id": 33,
+          "nombre": "Dimensiones y características de las puertas",
+          "codigo": "3.1",
+          "comprobacionesId": 3,
+          "defectosDetalle": [
+            {
+              "id": 142,
+              "defecto": "3.1.1 Puertas de piso de dimensiones no reglamentarias (G)" 
+            },
+            {
+              "id": 143,
+              "defecto": "3.1.2 Puertas de piso de características o materiales inadecuados (G)" 
+            },
+            {
+              "id": 144,
+              "defecto": "3.1.3 Existencia de aristas sin achaflanar o riesgo de atrapamiento de ropas en bisagras de las puertas de piso (L)" 
+            },
+            {
+              "id": 145,
+              "defecto": "3.1.4 Existencia de aristas sin achaflanar o riesgo de atrapamiento de ropas en bisagras de las puertas de piso (G)" 
+            },
+            {
+              "id": 146,
+              "defecto": "3.1.5 Altura puertas de piso insuficiente o ausencia de señales de advertencia y protección en dintel previstas en aplicación de la Norma UNE-EN 81-21 (especificar) (L)" 
+            },
+            {
+              "id": 147,
+              "defecto": "3.1.6 Altura puertas de piso insuficiente o ausencia de señales de advertencia y protección en dintel previstas en aplicación de la Norma UNE-EN 81-21 (especificar) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 34,
+          "nombre": "Estado físico de las puertas (robustez paneles, bisagras/guías y sistemas de suspensión en puertas automáticas)",
+          "codigo": "3.2",
+          "comprobacionesId": 3,
+          "defectosDetalle": [
+            {
+              "id": 148,
+              "defecto": "3.2.1 Falta de robustez de los paneles de las puertas de piso o de sus bisagras (G)" 
+            },
+            {
+              "id": 149,
+              "defecto": "3.2.2 Puertas de piso descolgadas, con rozamientos leves (L)" 
+            },
+            {
+              "id": 150,
+              "defecto": "3.2.3 Puertas de piso descolgadas, impidiendo su apertura o cierre correctamente (G)" 
+            },
+            {
+              "id": 151,
+              "defecto": "3.2.4 Puertas de piso con bisagras rotas o desprendidas (M)" 
+            },
+            {
+              "id": 152,
+              "defecto": "3.2.5 Oxidación de paneles y marcos en puertas de piso: Sin falta de material y sin pérdida de robustez (L)" 
+            },
+            {
+              "id": 153,
+              "defecto": "3.2.6 Oxidación de paneles y marcos en puertas de piso: Con corrosión que provoca falta de material o falta de robustez (G)" 
+            },
+            {
+              "id": 154,
+              "defecto": "3.2.7 Oxidación de paneles y marcos en puertas de piso: Con corrosión que provoca falta de material importante, que permite la introducción de algún objeto (M)" 
+            },
+            {
+              "id": 155,
+              "defecto": "3.2.8 Puertas de vidrio con defecto de fijación, características y/o protección (especificar) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 35,
+          "nombre": "Solidez fijación marcos de puertas de piso a la pared",
+          "codigo": "3.3",
+          "comprobacionesId": 3,
+          "defectosDetalle": [
+            {
+              "id": 156,
+              "defecto": "3.3.1 Fijación de los marcos de las puertas de piso con desplazamiento inferior a 5 mm (L)" 
+            },
+            {
+              "id": 157,
+              "defecto": "3.3.2 Fijación de los marcos de las puertas de piso con desplazamiento superiora 5 mm (G)" 
+            },
+            {
+              "id": 158,
+              "defecto": "3.3.3 Riesgo de desprendimiento y holguras excesiva de los marcos de las puertas de piso (M)" 
+            }
+          ]
+        },
+        {
+          "id": 36,
+          "nombre": "Estado y características de las mirillas",
+          "codigo": "3.4",
+          "comprobacionesId": 3,
+          "defectosDetalle": [
+            {
+              "id": 159,
+              "defecto": "3.4.1 Mirillas de puertas de piso inadecuadas en su forma, materiales o dimensiones, con leves holguras (inferior a 5 mm) o rotura sin riesgo de desprendimiento (L)" 
+            },
+            {
+              "id": 160,
+              "defecto": "3.4.2 Mirillas de puertas de piso con fijaciones defectuosas (G)" 
+            },
+            {
+              "id": 161,
+              "defecto": "3.4.3 Mirillas de puertas de piso sin vidrio o con falta de material que permite la introducción de cualquier objeto (M)" 
+            },
+            {
+              "id": 162,
+              "defecto": "3.4.4 El vidrio laminado de las mirillas carece del correspondiente marcado o el espesor 4.G indicado en el mismo no es reglamentario (solo con la Norma UNE-EN 81-20) (especificar)" 
+            }
+          ]
+        },
+        {
+          "id": 37,
+          "nombre": "Control presencia de cabina desde el acceso",
+          "codigo": "3.5",
+          "comprobacionesId": 3,
+          "defectosDetalle": [
+            {
+              "id": 163,
+              "defecto": "3.5.1 No existe o no funciona la señal luminosa de presencia de cabina (L)" 
+            }
+          ]
+        },
+        {
+          "id": 38,
+          "nombre": "Estado, fijación y características de las cerraduras",
+          "codigo": "3.6",
+          "comprobacionesId": 3,
+          "defectosDetalle": [
+            {
+              "id": 164,
+              "defecto": "3.6.1 Fijación inadecuada de las cerraduras de puertas de piso (sin riesgo inminente) (G)" 
+            },
+            {
+              "id": 165,
+              "defecto": "3.6.2 Fijación defectuosa de las cerraduras de puertas de piso (con riesgo inminente para correcto funcionamiento y seguridad del aparato) (M)" 
+            },
+            {
+              "id": 166,
+              "defecto": "3.6.3 Posibilidad de acceso a contactos eléctricos de las cerraduras desde la cabina o desde el exterior (G)" 
+            },
+            {
+              "id": 167,
+              "defecto": "3.6.4 Cerradura puerta acceso cabina no reglamentaria en (especificar) (G)" 
+            },
+            {
+              "id": 168,
+              "defecto": "3.6.5 Cerradura puerta acceso cabina no reglamentaria en (especificar) (M)" 
+            },
+            {
+              "id": 169,
+              "defecto": "3.6.6 Sistema de fijación de la protección de cerraduras de puertas de acceso cabina no adecuado (L)" 
+            }
+          ]
+        },
+        {
+          "id": 39,
+          "nombre": "Imposibilidad apertura puertas con ascensor en funcionamiento",
+          "codigo": "3.7",
+          "comprobacionesId": 3,
+          "defectosDetalle": [
+            {
+              "id": 170,
+              "defecto": "3.7.1 Posibilidad de apertura de puerta de piso (especificar) con el ascensor en funcionamiento (M)" 
+            }
+          ]
+        },
+        {
+          "id": 40,
+          "nombre": "Riesgo derivación a masa. Aislamiento conductores y elementos eléctricos de cerraduras",
+          "codigo": "3.8",
+          "comprobacionesId": 3,
+          "defectosDetalle": [
+            {
+              "id": 171,
+              "defecto": "3.8.1 Riesgo de derivación a masa de contactos o conexiones en cerraduras de puertas (especificar) (G)" 
+            },
+            {
+              "id": 172,
+              "defecto": "3.8.2 Estado defectuoso del aislamiento entre conductores y elementos eléctricos en cerraduras de puertas (G)" 
+            }
+          ]
+        },
+        {
+          "id": 41,
+          "nombre": "Existencia iluminación en rellano para apreciar presencia cabina",
+          "codigo": "3.9",
+          "comprobacionesId": 3,
+          "defectosDetalle": [
+            {
+              "id": 173,
+              "defecto": "3.9.1 Alumbrado deficiente en rellano, próximo a puertas de piso (L)" 
+            },
+            {
+              "id": 174,
+              "defecto": "3.9.2 Alumbrado deficiente en rellano, próximo a puertas de piso (G)" 
+            },
+            {
+              "id": 175,
+              "defecto": "3.9.3 Iluminación en rellano inexistente, próximo a puertas de piso (G)" 
+            }
+          ]
+        },
+        {
+          "id": 42,
+          "nombre": "Funcionamiento enclavamiento mecánico y eléctrico de las cerraduras",
+          "codigo": "3.10",
+          "comprobacionesId": 3,
+          "defectosDetalle": [
+            {
+              "id": 176,
+              "defecto": "3.10.1 Fallo de enclavamientos de cerradura de puertas de piso (permitiendo el movimiento de la cabina) (M)" 
+            },
+            {
+              "id": 177,
+              "defecto": "3.10.2 Posibilidad de manipulación de las cerraduras desde el exterior en hueco abierto (M)" 
+            },
+            {
+              "id": 178,
+              "defecto": "3.10.3 Parada del ascensor al tirar de alguna puerta (G)" 
+            }
+          ]
+        },
+        {
+          "id": 43,
+          "nombre": "Características y funcionamiento desenclavamiento de emergencia puertas de piso",
+          "codigo": "3.11",
+          "comprobacionesId": 3,
+          "defectosDetalle": [
+            {
+              "id": 179,
+              "defecto": "3.11.1 Las puertas de piso pueden abrirse con llave no especial (desenclavamiento emergencia fácilmente manipulable),o no funciona correctamente el desenclavamiento de emergencia (especificar) (G)" 
+            },
+            {
+              "id": 180,
+              "defecto": "3.11.2 Accionamiento desenclavamiento de emergencia puertas de piso no provoca parada ascensor (M)" 
+            }
+          ]
+        },
+        {
+          "id": 44,
+          "nombre": "Inexistencia cerraduras en puertas de piso (salvo excepciones)",
+          "codigo": "3.12",
+          "comprobacionesId": 3,
+          "defectosDetalle": [
+            {
+              "id": 181,
+              "defecto": "3.12.1 Existencia de otras cerraduras o cerrojos para el cierre de las puertas de piso que impiden evacuación normal de los pasajeros (L)" 
+            },
+            {
+              "id": 182,
+              "defecto": "3.12.2 Existencia de otras cerraduras o cerrojos para el cierre de las puertas de piso que impiden evacuación normal de los pasajeros (G)" 
+            },
+            {
+              "id": 183,
+              "defecto": "3.12.3 El ascensor funciona con llave introducida en la cerradura de puerta de piso (lado del camarín) (L)" 
+            }
+          ]
+        },
+        {
+          "id": 45,
+          "nombre": "Distancias zona desenclavamiento de cerraduras de puertas de piso",
+          "codigo": "3.13",
+          "comprobacionesId": 3,
+          "defectosDetalle": [
+            {
+              "id": 184,
+              "defecto": "3.13.1 Distancia de zona de desenclavamiento de cerraduras puertas de piso no reglamentaria (L)" 
+            },
+            {
+              "id": 185,
+              "defecto": "3.13.2 Distancia de zona de desenclavamiento de cerraduras puertas de piso no reglamentaria (G)" 
+            }
+          ]
+        },
+        {
+          "id": 46,
+          "nombre": "Cierre de las puertas con accionamiento automático",
+          "codigo": "3.14",
+          "comprobacionesId": 3,
+          "defectosDetalle": [
+            {
+              "id": 186,
+              "defecto": "3.14.1 Las puertas automáticas permanecen abiertas en ausencia de llamadas (en ascensores electromecánicos) (L)" 
+            },
+            {
+              "id": 187,
+              "defecto": "3.14.2 Las puertas automáticas permanecen abiertas en ausencia de llamadas (en ascensores hidráulicos) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 47,
+          "nombre": "Estado y características de los órganos de mando en rellano",
+          "codigo": "3.15",
+          "comprobacionesId": 3,
+          "defectosDetalle": [
+            {
+              "id": 188,
+              "defecto": "3.15.1 Órganos de mando de plantas, no inteligibles por personas con discapacidad (L)" 
+            },
+            {
+              "id": 189,
+              "defecto": "3.15.2 Botoneras de piso en mal estado de conservación (L)" 
+            },
+            {
+              "id": 190,
+              "defecto": "3.15.3 Botoneras de piso en mal estado de conservación (G)" 
+            }
+          ]
+        },
+        {
+          "id": 48,
+          "nombre": "Otros defectos",
+          "codigo": "3.16",
+          "comprobacionesId": 3,
+          "defectosDetalle": [
+            {
+              "id": 191,
+              "defecto": "3.16.1 Otros (leves) (L)" 
+            },
+            {
+              "id": 192,
+              "defecto": "3.16.2 Otros (graves) (G)" 
+            },
+            {
+              "id": 193,
+              "defecto": "3.16.3 Otros (muy graves) (M)" 
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "nombre": "Cabina, contrapeso y masa de equilibrado",
+      "codigo": "4",
+      "parentId": null,
+      "comprobacionesDetalle": [
+        {
+          "id": 49,
+          "nombre": "Características constructivas cabina (bastidor, techo, aberturas, material cerramientos y dimensiones)",
+          "codigo": "4.1",
+          "comprobacionesId": 4,
+          "defectosDetalle": [
+            {
+              "id": 194,
+              "defecto": "4.1.1 Bastidor o armazón de cabina no reglamentario (L)" 
+            },
+            {
+              "id": 195,
+              "defecto": "4.1.2 Bastidor o armazón de cabina no reglamentario (G)" 
+            },
+            {
+              "id": 196,
+              "defecto": "4.1.3 Bastidor o armazón de cabina no reglamentario (M)" 
+            },
+            {
+              "id": 197,
+              "defecto": "4.1.4 Techo de cabina sin resistencia suficiente (G)" 
+            },
+            {
+              "id": 198,
+              "defecto": "4.1.5 Aberturas de cabina no reglamentarias (L)" 
+            },
+            {
+              "id": 199,
+              "defecto": "4.1.6 Aberturas de cabina no reglamentarias (G)" 
+            },
+            {
+              "id": 200,
+              "defecto": "4.1.7 Altura interior de cabina no reglamentaria (L)" 
+            },
+            {
+              "id": 201,
+              "defecto": "4.1.8 Dimensiones de acceso a cabina no reglamentarias (L)" 
+            },
+            {
+              "id": 202,
+              "defecto": "4.1.9 Superficie útil de cabina no reglamentaria o suelo deslizante (especificar) (L)" 
+            },
+            {
+              "id": 203,
+              "defecto": "4.1.10 Características de paneles de vidrio de cabina no adecuadas (L)" 
+            },
+            {
+              "id": 204,
+              "defecto": "4.1.11 Fijaciones paneles de vidrio de cabina no adecuadas (G)" 
+            },
+            {
+              "id": 205,
+              "defecto": "4.1.12 Pasamanos de cabina con paneles de vidrio no existe o no es reglamentario (G)" 
+            },
+            {
+              "id": 206,
+              "defecto": "4.1.13 Zócalo perimetral exterior techo de cabina inexistente o no es reglamentario (en ascensores conformes a la Norma UNE-EN 81:20) (G)" 
+            },
+            {
+              "id": 207,
+              "defecto": "4.1.14 Revestimiento paneles de cabina no adecuado (G)" 
+            }
+          ]
+        },
+        {
+          "id": 50,
+          "nombre": "Estado de conservación y seguridad",
+          "codigo": "4.2",
+          "comprobacionesId": 4,
+          "defectosDetalle": [
+            {
+              "id": 208,
+              "defecto": "4.2.1 Deformaciones leves/oxidación localizada en cabina (L)" 
+            },
+            {
+              "id": 209,
+              "defecto": "4.2.2 Corrosiones/perforaciones en cabina (G)" 
+            },
+            {
+              "id": 210,
+              "defecto": "4.2.3 Paneles en cabina mal fijados: sin riesgo de desprendimiento (G)" 
+            },
+            {
+              "id": 211,
+              "defecto": "4.2.4 Paneles en cabina mal fijados: con riesgo de desprendimiento (M)" 
+            },
+            {
+              "id": 212,
+              "defecto": "4.2.5 Resistencia insuficiente de suelo, techo y paredes (deformación excesiva, rotura o materiales inadecuados) (G)" 
+            },
+            {
+              "id": 213,
+              "defecto": "4.2.6 Resistencia insuficiente de suelo, techo y paredes (deformación excesiva, rotura o materiales inadecuados) (M)" 
+            },
+            {
+              "id": 214,
+              "defecto": "4.2.7 Fijación insegura (en cabina autoportante) o suelo inestable (M)" 
+            }
+          ]
+        },
+        {
+          "id": 51,
+          "nombre": "Maniobra de inspección y toma de corriente en techo cabina",
+          "codigo": "4.3",
+          "comprobacionesId": 4,
+          "defectosDetalle": [
+            {
+              "id": 215,
+              "defecto": "4.3.1 Defecto en conmutador de maniobra normal/inspección sobre el techo de cabina (especificar) (G)" 
+            },
+            {
+              "id": 216,
+              "defecto": "4.3.2 Defecto en pulsadores de movimiento de cabina para inspección sobre el techo de cabina (especificar) (L)" 
+            },
+            {
+              "id": 217,
+              "defecto": "4.3.3 Defecto en pulsadores de movimiento de cabina para inspección sobre el techo de cabina (especificar) (G)" 
+            },
+            {
+              "id": 218,
+              "defecto": "4.3.4 Defecto en dispositivo de parada sobre el techo de cabina (G)" 
+            },
+            {
+              "id": 219,
+              "defecto": "4.3.5 Defecto o inexistencia de toma de corriente adecuada sobre el techo de cabina (especificar) (L)" 
+            },
+            {
+              "id": 220,
+              "defecto": "4.3.6 Defecto de funcionamiento o falta iluminación emergencia en pulsador de alarma sobre el techo de cabina (especificar (L)" 
+            }
+          ]
+        },
+        {
+          "id": 52,
+          "nombre": "Existencia, características y estado de puertas de cabina y sus dispositivos de cierre",
+          "codigo": "4.4",
+          "comprobacionesId": 4,
+          "defectosDetalle": [
+            {
+              "id": 221,
+              "defecto": "4.4.1 Desde el interior de cabina no se determina la posición del recorrido (n° de planta) (L)" 
+            },
+            {
+              "id": 222,
+              "defecto": "4.4.2 Puerta de cabina en mal estado de conservación (G)" 
+            },
+            {
+              "id": 223,
+              "defecto": "4.4.3 Holguras excesivas entre puertas de cabina o entre puertas y umbral (G)" 
+            },
+            {
+              "id": 224,
+              "defecto": "4.4.4 Mirillas en puertas de cabina deterioradas o no reglamentarias (L)" 
+            },
+            {
+              "id": 225,
+              "defecto": "4.4.5 Mirillas en puertas de cabina deterioradas o no reglamentarias (G)" 
+            },
+            {
+              "id": 226,
+              "defecto": "4.4.6 Inexistencia de puertas en cabina (siendo preceptivo) (M)" 
+            },
+            {
+              "id": 227,
+              "defecto": "4.4.7 Mirillas rotas y con posibilidad de introducir objetos (M)" 
+            },
+            {
+              "id": 228,
+              "defecto": "4.4.8 Dispositivos de protección cierre de puertas automáticas defectuosos (esfuerzo > 150 N) o no revierte el movimiento de cierre de la puerta) (especificar) (G)" 
+            },
+            {
+              "id": 229,
+              "defecto": "4.4.9 Dispositivos de protección cierre de puertas automáticas defectuosos (esfuerzo > 150 N) o no revierte el movimiento de cierre de la puerta) (especificar) (M)" 
+            },
+            {
+              "id": 230,
+              "defecto": "4.4.10 No existen o no funcionan las medidas de seguridad compensatorias en caso de ascensores autorizados sin puertas de cabina (G)" 
+            },
+            {
+              "id": 231,
+              "defecto": "4.4.11 No existen o no funcionan las medidas de seguridad compensatorias en caso de ascensores autorizados sin puertas de cabina (M)" 
+            },
+            {
+              "id": 232,
+              "defecto": "4.4.12 Inexistencia de barrera/célula fotoeléctrica en la entrada de la cabina (siendo preceptiva) o no reglamentaria (G)" 
+            },
+            {
+              "id": 233,
+              "defecto": "4.4.13 Inexistencia pictograma de manipulación con medios de carga en los accesos pertinentes (sólo para ascensores conformes a la Norma UNE-EN 81-20, y que les aplique) (L)" 
+            },
+            {
+              "id": 234,
+              "defecto": "4.4.14 Inexistencia pictograma de manipulación con medios de carga en los accesos pertinentes (sólo para ascensores conformes a la Norma UNE-EN 81-20, y que les aplique) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 53,
+          "nombre": "Enclavamiento y dispositivo control de cierre de puertas de cabina",
+          "codigo": "4.5",
+          "comprobacionesId": 4,
+          "defectosDetalle": [
+            {
+              "id": 235,
+              "defecto": "4.5.1 Dispositivo enclavamiento y control de cierre de puertas de cabina no funciona correctamente (el ascensor funciona con puertas abiertas) (M)" 
+            },
+            {
+              "id": 236,
+              "defecto": "4.5.2 Incumplimiento de medidas alternativas aprobadas por la Administración (G)" 
+            },
+            {
+              "id": 237,
+              "defecto": "4.5.3 Incumplimiento de medidas alternativas aprobadas por la Administración (M)" 
+            }
+          ]
+        },
+        {
+          "id": 54,
+          "nombre": "Existencia y características ventilación de cabina",
+          "codigo": "4.6",
+          "comprobacionesId": 4,
+          "defectosDetalle": [
+            {
+              "id": 238,
+              "defecto": "4.6.1 Inexistencia/inadecuada ventilación en cabina (especificar) (L)" 
+            },
+            {
+              "id": 239,
+              "defecto": "4.6.2 Inexistencia/inadecuada ventilación en cabina (especificar) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 55,
+          "nombre": "Inexistencia dispositivo de parada en interior cabina (salvo excepciones)",
+          "codigo": "4.7",
+          "comprobacionesId": 4,
+          "defectosDetalle": [
+            {
+              "id": 240,
+              "defecto": "4.7.1 Existencia de dispositivo de parada en el interior de cabina (L)" 
+            }
+          ]
+        },
+        {
+          "id": 56,
+          "nombre": "Alumbrado general de cabina",
+          "codigo": "4.8",
+          "comprobacionesId": 4,
+          "defectosDetalle": [
+            {
+              "id": 241,
+              "defecto": "4.8.1 Iluminación en cabina inferior al mínimo exigido (L)" 
+            },
+            {
+              "id": 242,
+              "defecto": "4.8.2 Lámparas de iluminación cabina fundidas o encendido intermitente (G)" 
+            }
+          ]
+        },
+        {
+          "id": 57,
+          "nombre": "Alumbrado de emergencia en cabina",
+          "codigo": "4.9",
+          "comprobacionesId": 4,
+          "defectosDetalle": [
+            {
+              "id": 243,
+              "defecto": "4.9.1 Inexistencia, mal funcionamiento o lámpara fundida en el alumbrado de emergencia de cabina (especificar) (L)" 
+            }
+          ]
+        },
+        {
+          "id": 58,
+          "nombre": "Existencia y características faldón",
+          "codigo": "4.10",
+          "comprobacionesId": 4,
+          "defectosDetalle": [
+            {
+              "id": 244,
+              "defecto": "4.10.1 Faldón inexistente o no reglamentario (especificar). (G)" 
+            },
+            {
+              "id": 245,
+              "defecto": "4.10.2 No se cumplen las condiciones de funcionamiento o altura parte vertical fija del faldón retráctil en pisadera de cabina, requeridas por aplicación de la Norma UNE-EN 81-21 (especificar) (G)" 
+            },
+            {
+              "id": 246,
+              "defecto": "4.10.3 No se proporcionan las advertencias requeridas sobre el faldón de cabina extensible, requeridas por aplicación de la Norma UNE-EN 81-21 (L)" 
+            }
+          ]
+        },
+        {
+          "id": 59,
+          "codigo": "4.11",
+          "nombre": "Existencia y datos incluidos en placas de cabina",
+          "comprobacionesId": 4,
+          "defectosDetalle": [
+            {
+              "id": 247,
+              "defecto": "4.11.1 Falta de placas en cabina, o con datos requeridos no legibles (especificar) (L)" 
+            }
+          ]
+        },
+        {
+          "id": 60,
+          "nombre": "Existencia y características barandilla en techo cabina (cuando se precisa)",
+          "codigo": "4.12",
+          "comprobacionesId": 4,
+          "defectosDetalle": [
+            {
+              "id": 248,
+              "defecto": "4.12.1 Inexistencia o características inadecuadas de la barandilla en techo de cabina y/o sus elementos (especificar) (G)" 
+            },
+            {
+              "id": 249,
+              "defecto": "4.12.2 Falta de cartel de advertencia asociado a barandilla en techo cabina (especificar) (L)" 
+            }
+          ]
+        },
+        {
+          "id": 61,
+          "nombre": "Existencia dispositivo control sobrecarga de cabina",
+          "codigo": "4.13",
+          "comprobacionesId": 4,
+          "defectosDetalle": [
+            {
+              "id": 250,
+              "defecto": "4.13.1 No existe o está inhabilitado el dispositivo de control de carga de cabina (G)" 
+            }
+          ]
+        },
+        {
+          "id": 62,
+          "nombre": "Estado conservación conjunto contrapeso/masa de equilibrado",
+          "codigo": "4.14",
+          "comprobacionesId": 4,
+          "defectosDetalle": [
+            {
+              "id": 251,
+              "defecto": "4.14.1 Defecto de guiado del contrapeso (características inadecuadas de las guías, falta o rotura de rozaderas o piezas de fijación, poleas fijadas sobre el contrapeso o masa de equilibrado sin protección,...) (especificar) (G)" 
+            },
+            {
+              "id": 252,
+              "defecto": "4.14.2 Deficiente fijación de pesas en el bastidor de contrapeso (guías, varillas, etc.) (L)" 
+            },
+            {
+              "id": 253,
+              "defecto": "4.14.3 Deficiente fijación de pesas en el bastidor de contrapeso (guías, varillas, etc.) (G)" 
+            },
+            {
+              "id": 254,
+              "defecto": "4.14.4 Bastidor de contrapeso o en sus componentes con: rotura o deformación (G)" 
+            },
+            {
+              "id": 255,
+              "defecto": "4.14.5 Bastidor de contrapeso o en sus componentes con: rotura o deformación (M)" 
+            },
+            {
+              "id": 256,
+              "defecto": "4.14.6 Bastidor de contrapeso o en sus componentes con: oxidaciones (L)" 
+            },
+            {
+              "id": 257,
+              "defecto": "4.14.7 Bastidor de contrapeso o en sus componentes con: oxidaciones (G)" 
+            },
+            {
+              "id": 258,
+              "defecto": "4.14.8 Estado deficiente de las pesas en el bastidor de contrapeso (G)" 
+            }
+          ]
+        },
+        {
+          "id": 63,
+          "nombre": "Ubicación del contrapeso/masa de equilibrado",
+          "codigo": "4.15",
+          "comprobacionesId": 4,
+          "defectosDetalle": [
+            {
+              "id": 259,
+              "defecto": "4.15.1 Contrapesos o masas de equilibrado en recintos independientes no inspeccionables (G)" 
+            },
+            {
+              "id": 260,
+              "defecto": "4.15.2 No se cumplen condiciones particulares para ubicación de contrapeso o masa de equilibrado en recintos independientes, previstas en RAE / la Norma UNE-EN 81-21 / ITC AEM 1/2024 Anexo VII.7 (especificar) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 64,
+          "nombre": "Estado y características de los órganos de mando en cabina",
+          "codigo": "4.16",
+          "comprobacionesId": 4,
+          "defectosDetalle": [
+            {
+              "id": 261,
+              "defecto": "4.16.1 Órganos de mando de cabina, no inteligibles por personas con discapacidad (L)" 
+            }
+          ]
+        },
+        {
+          "id": 65,
+          "nombre": "Salvavidas de cabina",
+          "codigo": "4.17",
+          "comprobacionesId": 4,
+          "defectosDetalle": [
+            {
+              "id": 262,
+              "defecto": "4.17.1 Falta o no funciona el dispositivo salvavidas bajo la cabina (M)" 
+            }
+          ]
+        },
+        {
+          "id": 66,
+          "nombre": "Otros defectos",
+          "codigo": "4.18",
+          "comprobacionesId": 4,
+          "defectosDetalle": [
+            {
+              "id": 263,
+              "defecto": "4.18.1 Otros (leves) (L)" 
+            },
+            {
+              "id": 264,
+              "defecto": "4.18.2 Otros (graves) (G)" 
+            },
+            {
+              "id": 265,
+              "defecto": "4.18.3 Otros (muy graves) (M)" 
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "nombre": "Suspensión, compensación, protección contra la sobrevelocidad y protección contra el movimiento incontrolado de la cabina",
+      "codigo": "5",
+      "parentId": null,
+      "comprobacionesDetalle": [
+        {
+          "id": 67,
+          "nombre": "Estado cables de suspensión",
+          "codigo": "5.1",
+          "comprobacionesId": 5,
+          "defectosDetalle": [
+            {
+              "id": 266,
+              "defecto": "5.1.1 Cable/s suspensión cuya condición requiere su sustitución (G)" 
+            },
+            {
+              "id": 267,
+              "defecto": "5.1.2 Cable/s suspensión con: corrosión con falta de material, cocas, aplastamiento o deformaciones (especificar) (G)" 
+            },
+            {
+              "id": 268,
+              "defecto": "5.1.3 Cable/s suspensión con: corrosión con falta de material, cocas, aplastamiento o deformaciones (especificar) (M)" 
+            },
+            {
+              "id": 269,
+              "defecto": "5.1.4 Cable/s suspensión con: oxidación superficial (L)" 
+            },
+            {
+              "id": 270,
+              "defecto": "5.1.5 Cable/s suspensión cuya condición requiere su rechazo inmediato (M)" 
+            },
+            {
+              "id": 271,
+              "defecto": "5.1.6 Cable/s suspensión con empalmes (M)" 
+            },
+            {
+              "id": 272,
+              "defecto": "5.1.7 Desgaste excesivo en los cables de suspensión (reducción del diámetro nominal superiora un 6%) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 68,
+          "nombre": "Equilibrado cables de suspensión",
+          "codigo": "5.2",
+          "comprobacionesId": 5,
+          "defectosDetalle": [
+            {
+              "id": 273,
+              "defecto": "5.2.1 Cables de suspensión mal equilibrados (L)" 
+            },
+            {
+              "id": 274,
+              "defecto": "5.2.2 Resortes rotoso deteriorados en sistema equilibrado de cables de suspensión (G)" 
+            },
+            {
+              "id": 275,
+              "defecto": "5.2.3 Inexistencia o mal funcionamiento del dispositivo de seguridad por alargamiento desigual de cables de suspensión (caso de ser preceptivo) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 69,
+          "nombre": "Estado amarres cables",
+          "codigo": "5.3",
+          "comprobacionesId": 5,
+          "defectosDetalle": [
+            {
+              "id": 276,
+              "defecto": "5.3.1 Falta de contratuerca o pasador en cables de suspensión (G)" 
+            },
+            {
+              "id": 277,
+              "defecto": "5.3.2 Amarre de cables de suspensión defectuoso o no adecuado (G)" 
+            },
+            {
+              "id": 278,
+              "defecto": "5.3.3 Amarre de cables de suspensión no reglamentario (M)" 
+            }
+          ]
+        },
+        {
+          "id": 70,
+          "nombre": "Distancias contrapeso-amortiguador con cabina en planta superior",
+          "codigo": "5.4",
+          "comprobacionesId": 5,
+          "defectosDetalle": [
+            {
+              "id": 279,
+              "defecto": "5.4.1 Cables de suspensión largos/cortos (especificar): que comporta reducción de distancias de seguridad (L)" 
+            },
+            {
+              "id": 280,
+              "defecto": "5.4.2 Cables de suspensión largos/cortos (especificar): que no comporta reducción de distancias de seguridad (G)" 
+            }
+          ]
+        },
+        {
+          "id": 71,
+          "nombre": "Adherencia y presión cables sobre gargantas polea motriz",
+          "codigo": "5.5",
+          "comprobacionesId": 5,
+          "defectosDetalle": [
+            {
+              "id": 281,
+              "defecto": "5.5.1 Excesiva adherencia de cables en la polea de tracción (G)" 
+            },
+            {
+              "id": 282,
+              "defecto": "5.5.2 Cable/s de suspensión hundido/s irregularmente en gargantas (L)" 
+            },
+            {
+              "id": 283,
+              "defecto": "5.5.3 Cable/s de suspensión hundido/s irregularmente en gargantas (G)" 
+            },
+            {
+              "id": 284,
+              "defecto": "5.5.4 Excesiva adherencia y si dispone de dispositivo eléctrico de seguridad no funciona adecuadamente (sólo para la Norma UNE-EN 81-20) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 72,
+          "nombre": "Falta de adherencia o deslizamiento cables en polea motriz",
+          "codigo": "5.6",
+          "comprobacionesId": 5,
+          "defectosDetalle": [
+            {
+              "id": 285,
+              "defecto": "5.6.1 Falta de adherencia de la polea motriz (G)" 
+            },
+            {
+              "id": 286,
+              "defecto": "5.6.2 Deslizamiento excesivo de cables (L)" 
+            }
+          ]
+        },
+        {
+          "id": 73,
+          "nombre": "Estado y características protecciones en medios de suspensión y tracción",
+          "codigo": "5.7",
+          "comprobacionesId": 5,
+          "defectosDetalle": [
+            {
+              "id": 287,
+              "defecto": "5.7.1 Inexistencia de protecciones en alguna polea de suspensión (G)" 
+            },
+            {
+              "id": 288,
+              "defecto": "5.7.2 Características inadecuadas de las protecciones en medios de suspensión y tracción (especificar) (L)" 
+            },
+            {
+              "id": 289,
+              "defecto": "5.7.3 Características inadecuadas de las protecciones en medios de suspensión y tracción (especificar) (G)" 
+            },
+            {
+              "id": 290,
+              "defecto": "5.7.4 Sistema de fijación inadecuado de la protección en medios de suspensión y tracción (especificar) (L)" 
+            },
+            {
+              "id": 291,
+              "defecto": "5.7.5 Sistema de fijación inadecuado de la protección en medios de suspensión y tracción (especificar) (M)" 
+            },
+            {
+              "id": 292,
+              "defecto": "5.7.6 Existencia en hueco de poleas de desvío ubicadas dentro de la proyección del techo de cabina (G)" 
+            },
+            {
+              "id": 293,
+              "defecto": "5.7.7 No se cumplen particularidades para la instalación de poleas de desvío en el techo de cabina por aplicación de la Norma UNE-EN 81-21 (especificar) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 74,
+          "nombre": "Existencia, características y estado del/de los paracaídas",
+          "codigo": "5.8",
+          "comprobacionesId": 5,
+          "defectosDetalle": [
+            {
+              "id": 294,
+              "defecto": "5.8.1 Características no adecuadas o estado aparente defectuoso del paracaídas (especificar) (M)" 
+            },
+            {
+              "id": 295,
+              "defecto": "5.8.2 Inexistencia del paracaídas (M)" 
+            },
+            {
+              "id": 296,
+              "defecto": "5.8.3 Inexistencia identificación marcado CE, como componente de seguridad, en paracaídas (L)" 
+            },
+            {
+              "id": 297,
+              "defecto": "5.8.4 Inexistencia identificación marcado CE, como componente de seguridad, en paracaídas (G)" 
+            },
+            {
+              "id": 298,
+              "defecto": "5.8.5 Inexistencia de la placa de características en el paracaídas o placa de características incorrecta (L)" 
+            },
+            {
+              "id": 299,
+              "defecto": "5.8.6 Inexistencia de la placa de características en el paracaídas o placa de características incorrecta (G)" 
+            }
+          ]
+        },
+        {
+          "id": 75,
+          "nombre": "Prueba actuación del/de los paracaídas",
+          "codigo": "5.9",
+          "comprobacionesId": 5,
+          "defectosDetalle": [
+            {
+              "id": 300,
+              "defecto": "5.9.1 El paracaídas no actúa correctamente (especificar) (M)" 
+            },
+            {
+              "id": 301,
+              "defecto": "5.9.2 El dispositivo eléctrico no bloquea el motor tras la actuación del paracaídas (M)" 
+            },
+            {
+              "id": 302,
+              "defecto": "5.9.3 Alguna de las cuñas queda sin actuar tras la actuación del paracaídas (M)" 
+            }
+          ]
+        },
+        {
+          "id": 76,
+          "nombre": "Características y accesibilidad limitador de velocidad",
+          "codigo": "5.10",
+          "comprobacionesId": 5,
+          "defectosDetalle": [
+            {
+              "id": 303,
+              "defecto": "5.10.1 Características inadecuadas del limitador de velocidad (G)" 
+            },
+            {
+              "id": 304,
+              "defecto": "5.10.2 Características inadecuadas del limitador de velocidad (M)" 
+            },
+            {
+              "id": 305,
+              "defecto": "5.10.3 Limitador de velocidad no reglamentario (M)" 
+            },
+            {
+              "id": 306,
+              "defecto": "5.10.4 Limitador de velocidad inaccesible desde el exterior del hueco (G)" 
+            },
+            {
+              "id": 307,
+              "defecto": "5.10.5 Limitador sin placa de características (G)" 
+            },
+            {
+              "id": 308,
+              "defecto": "5.10.6 Limitador sin placa de características (G)" 
+            },
+            {
+              "id": 309,
+              "defecto": "5.10.7 Inexistencia identificación marcado CE, como componente de seguridad, en limitador de velocidad (L)" 
+            },
+            {
+              "id": 310,
+              "defecto": "5.10.8 Inexistencia identificación marcado CE, como componente de seguridad, en limitador de velocidad (G)" 
+            }
+          ]
+        },
+        {
+          "id": 77,
+          "nombre": "Estado mecanismos y fijación de los limitadores de velocidad",
+          "codigo": "5.11",
+          "comprobacionesId": 5,
+          "defectosDetalle": [
+            {
+              "id": 311,
+              "defecto": "5.11.1 Desgaste excesivo de la polea del limitador (G)" 
+            },
+            {
+              "id": 312,
+              "defecto": "5.11.2 Desgaste excesivo de la polea del limitador que provoca el deslizamiento del cable cuando el limitador está bloqueado (M)" 
+            },
+            {
+              "id": 313,
+              "defecto": "5.11.3 Falta de precinto o precinto roto en el limitador (G)" 
+            },
+            {
+              "id": 314,
+              "defecto": "5.11.4 Falta de fijación del limitadora su base (M)" 
+            },
+            {
+              "id": 315,
+              "defecto": "5.11.5 Holguras excesivas o falta de movilidad de la polea (G)" 
+            },
+            {
+              "id": 316,
+              "defecto": "5.11.6 Limitador con muelles rotos, mal fijados o deformados, o evidencias de manipulación que afecta a su funcionamiento (M)" 
+            },
+            {
+              "id": 317,
+              "defecto": "5.11.7 Limitador sin indicación de sentido de giro de actuación del paracaídas (L)" 
+            }
+          ]
+        },
+        {
+          "id": 78,
+          "nombre": "Estado cable limitador y amarres",
+          "codigo": "5.12",
+          "comprobacionesId": 5,
+          "defectosDetalle": [
+            {
+              "id": 318,
+              "defecto": "5.12.1 Cable del limitador no adecuado o defectuoso o requiere sustitución o rechazo (especificar) (G)" 
+            },
+            {
+              "id": 319,
+              "defecto": "5.12.2 Cable del limitador no adecuado o defectuoso o requiere sustitución o rechazo (especificar) (M)" 
+            },
+            {
+              "id": 320,
+              "defecto": "5.12.3 Defectos en sistema de tensado cable limitador (G)" 
+            },
+            {
+              "id": 321,
+              "defecto": "5.12.4 El cable del limitador roza con elementos de la construcción (M)" 
+            },
+            {
+              "id": 322,
+              "defecto": "5.12.5 Inexistencia o mal funcionamiento del dispositivo eléctrico de control, destensado o rotura cable limitador (G)" 
+            }
+          ]
+        },
+        {
+          "id": 79,
+          "nombre": "Prueba de funcionamiento limitador de velocidad",
+          "codigo": "5.13",
+          "comprobacionesId": 5,
+          "defectosDetalle": [
+            {
+              "id": 323,
+              "defecto": "5.13.1 Velocidad de actuación del limitador incorrecta (superior al límite máximo establecido por el fabricante) (M)" 
+            },
+            {
+              "id": 324,
+              "defecto": "5.13.2 Dispositivo eléctrico de seguridad del limitador inexistente o inoperante (G)" 
+            },
+            {
+              "id": 325,
+              "defecto": "5.13.3 Dispositivo eléctrico de seguridad del limitador inexistente o inoperante (M)" 
+            },
+            {
+              "id": 326,
+              "defecto": "5.13.4 El limitador no actúa sobre el mecanismo de actuación del paracaídas (M)" 
+            },
+            {
+              "id": 327,
+              "defecto": "5.13.5 Imposibilidad de probar el limitador (acceso o comprobación) (M)" 
+            }
+          ]
+        },
+        {
+          "id": 80,
+          "nombre": "Estado mecanismos y dispositivo actuación paracaídas para A.H. o de contrapeso (por rotura suspensión o cable seguridad)",
+          "codigo": "5.14",
+          "comprobacionesId": 5,
+          "defectosDetalle": [
+            {
+              "id": 328,
+              "defecto": "5.14.1 Defectos en el estado de los mecanismos y su actuación sobre el paracaídas (M)" 
+            },
+            {
+              "id": 329,
+              "defecto": "5.14.2 Imposibilidad de realizar el ensayo de actuación de paracaídas por rotura de los elementos de suspensión en ascensores hidráulicos, desde el exterior del hueco (M)" 
+            }
+          ]
+        },
+        {
+          "id": 81,
+          "nombre": "En A.H. prueba dispositivo de seguridad contra caída libre /velocidad excesiva, válvula paracaídas y dispositivo antideriva",
+          "codigo": "5.15",
+          "comprobacionesId": 5,
+          "defectosDetalle": [
+            {
+              "id": 330,
+              "defecto": "5.15.1 No existen o son defectuosos los dispositivos de seguridad contra la caída libre de la cabina o descenso a velocidad excesiva (especificar) (M)" 
+            },
+            {
+              "id": 331,
+              "defecto": "5.15.2 No actúa la válvula paracaídas (M)" 
+            }
+          ]
+        },
+        {
+          "id": 82,
+          "nombre": "Dispositivo protección contra sobrevelocidad de cabina en subida (en A.E. de tracción por adherencia)",
+          "codigo": "5.16",
+          "comprobacionesId": 5,
+          "defectosDetalle": [
+            {
+              "id": 332,
+              "defecto": "5.16.1 Defecto en dispositivo de protección contra sobrevelocidad de la cabina en subida (especificar) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 83,
+          "nombre": "Existencia y actuación del sistema de protección contra el movimiento incontrolado de la cabina",
+          "codigo": "5.17",
+          "comprobacionesId": 5,
+          "defectosDetalle": [
+            {
+              "id": 333,
+              "defecto": "5.17.1 No existe o no actúa correctamente el sistema de protección contra el movimiento incontrolado de la cabina (especificar) (G)" 
+            },
+            {
+              "id": 334,
+              "defecto": "5.17.2 No existe o no actúa correctamente el sistema de protección contra el movimiento incontrolado de la cabina (especificar) (M)" 
+            },
+            {
+              "id": 335,
+              "defecto": "5.17.3 No existe la placa de características del sistema de protección contra el movimiento incontrolado de la cabina (L)" 
+            },
+            {
+              "id": 336,
+              "defecto": "5.17.4 Inexistencia identificación del marcado CE, como componente de seguridad, en sistema de protección contra el movimiento incontrolado de la cabina (L)" 
+            }
+          ]
+        },
+        {
+          "id": 84,
+          "nombre": "Otros",
+          "codigo": "5.18",
+          "comprobacionesId": 5,
+          "defectosDetalle": [
+            {
+              "id": 337,
+              "defecto": "5.18.1 Otros (leves) (L)" 
+            },
+            {
+              "id": 338,
+              "defecto": "5.18.2 Otros (graves) (G)" 
+            },
+            {
+              "id": 339,
+              "defecto": "5.18.3 Otros (muy graves) (M)" 
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "nombre": "Guías, amortiguadores y dispositivos de seguridad de final de recorrido",
+      "codigo": "6",
+      "parentId": null,
+      "comprobacionesDetalle": [
+        {
+          "id": 85,
+          "nombre": "Características, estado y fijación guías de cabina",
+          "codigo": "6.1",
+          "comprobacionesId": 6,
+          "defectosDetalle": [
+            {
+              "id": 340,
+              "defecto": "6.1.1 Características no reglamentarias de las guías de cabina (G)" 
+            },
+            {
+              "id": 341,
+              "defecto": "6.1.2 Deformaciones importantes en las guías de cabina (G)" 
+            },
+            {
+              "id": 342,
+              "defecto": "6.1.3 Deformaciones importantes en las guías de cabina (M)" 
+            },
+            {
+              "id": 343,
+              "defecto": "6.1.4 Corrosiones o falta de mecanizado en las guías de cabina (G)" 
+            },
+            {
+              "id": 344,
+              "defecto": "6.1.5 Corrosiones o falta de mecanizado en las guías de cabina (M)" 
+            },
+            {
+              "id": 345,
+              "defecto": "6.1.6 Fijaciones o anclajes no seguros de las guías de cabina (G)" 
+            },
+            {
+              "id": 346,
+              "defecto": "6.1.7 Fijaciones o anclajes no seguros de las guías de cabina (M)" 
+            }
+          ]
+        },
+        {
+          "id": 86,
+          "nombre": "Características, estado y fijación guías contrapeso o masa de equilibrado y tensores cable-guía ubicados en recintos independientes",
+          "codigo": "6.2",
+          "comprobacionesId": 6,
+          "defectosDetalle": [
+            {
+              "id": 347,
+              "defecto": "6.2.1 Características no reglamentarias de las guías de contrapeso (G)" 
+            },
+            {
+              "id": 348,
+              "defecto": "6.2.2 Deformaciones importantes en las guías de contrapeso (G)" 
+            },
+            {
+              "id": 349,
+              "defecto": "6.2.3 Deformaciones importantes en las guías de contrapeso (M)" 
+            },
+            {
+              "id": 350,
+              "defecto": "6.2.4 Corrosiones o falta de mecanizado en las guías de contrapeso (G)" 
+            },
+            {
+              "id": 351,
+              "defecto": "6.2.5 Corrosiones o falta de mecanizado en las guías de contrapeso (M)" 
+            },
+            {
+              "id": 352,
+              "defecto": "6.2.6 Fijaciones o anclajes no seguros de las guías de contrapeso (G)" 
+            },
+            {
+              "id": 353,
+              "defecto": "6.2.7 Fijaciones o anclajes no seguros de las guías de contrapeso (M)" 
+            },
+            {
+              "id": 354,
+              "defecto": "6.2.8 Tensores cable-guía de contrapeso no inspeccionables en sus extremos (G)" 
+            },
+            {
+              "id": 355,
+              "defecto": "6.2.9 Tensores cable-guía de contrapeso no inspeccionables en sus extremos (M)" 
+            }
+          ]
+        },
+        {
+          "id": 87,
+          "nombre": "Existencia, estado y características topes bajo cabina y contrapeso",
+          "codigo": "6.3",
+          "comprobacionesId": 6,
+          "defectosDetalle": [
+            {
+              "id": 356,
+              "defecto": "6.3.1 Topes o amortiguadores de cabina /contrapeso (especificar): en estado defectuoso o con corrosiones (G)" 
+            },
+            {
+              "id": 357,
+              "defecto": "6.3.2 Topes o amortiguadores de cabina /contrapeso (especificar): con oxidaciones (L)" 
+            },
+            {
+              "id": 358,
+              "defecto": "6.3.3 Inestabilidad, falta de fijaciones o diferencia de características (caso de haber dos o más) en topes o amortiguadores de cabina/contrapeso (especificar) (G)" 
+            },
+            {
+              "id": 359,
+              "defecto": "6.3.4 Inexistencia de topes, pedestales o amortiguadores de cabina /contrapeso o no son reglamentarios (especificar) (G)" 
+            },
+            {
+              "id": 360,
+              "defecto": "6.3.5 Inexistencia de topes, pedestales o amortiguadores de cabina /contrapeso o no son reglamentarios (especificar) (M)" 
+            },
+            {
+              "id": 361,
+              "defecto": "6.3.6 En ascensores hidráulicos con amortiguadores comprimidos, el émbolo golpea la base del cilindro (L)" 
+            },
+            {
+              "id": 362,
+              "defecto": "6.3.7 En ascensores hidráulicos con amortiguadores comprimidos, el émbolo golpea la base del cilindro (G)" 
+            }
+          ]
+        },
+        {
+          "id": 88,
+          "nombre": "Estado conservación y recuperación en amortiguadores hidráulicos",
+          "codigo": "6.4",
+          "comprobacionesId": 6,
+          "defectosDetalle": [
+            {
+              "id": 363,
+              "defecto": "6.4.1 Fugas de líquido en amortiguadores hidráulicos (L)" 
+            },
+            {
+              "id": 364,
+              "defecto": "6.4.2 Fugas de líquido en amortiguadores hidráulicos (G)" 
+            },
+            {
+              "id": 365,
+              "defecto": "6.4.3 Inestabilidad o falta de fijaciones en amortiguadores hidráulicos (L)" 
+            },
+            {
+              "id": 366,
+              "defecto": "6.4.4 Inestabilidad o falta de fijaciones en amortiguadores hidráulicos (G)" 
+            },
+            {
+              "id": 367,
+              "defecto": "6.4.5 Amortiguador hidráulico no actúa o no recupera correctamente (G)" 
+            }
+          ]
+        },
+        {
+          "id": 89,
+          "nombre": "Existencia y funcionamiento dispositivo control retorno posición normal en amortiguadores a disipación de energía",
+          "codigo": "6.5",
+          "comprobacionesId": 6,
+          "defectosDetalle": [
+            {
+              "id": 368,
+              "defecto": "6.5.1 Inexistencia o mal funcionamiento del dispositivo eléctrico de seguridad (control retorno posición normal) en amortiguadores de disipación de energía (L)" 
+            }
+          ]
+        },
+        {
+          "id": 90,
+          "nombre": "Marcado CE en amortiguadores según Directiva (cuando aplica)",
+          "codigo": "6.6",
+          "comprobacionesId": 6,
+          "defectosDetalle": [
+            {
+              "id": 369,
+              "defecto": "6.6.1 Inexistencia identificación del marcado CE, como componente de seguridad, en amortiguador de ... (especificar) (L)" 
+            }
+          ]
+        },
+        {
+          "id": 91,
+          "nombre": "Estado, características y funcionamiento dispositivos de parada en los niveles extremos",
+          "codigo": "6.7",
+          "comprobacionesId": 6,
+          "defectosDetalle": [
+            {
+              "id": 370,
+              "defecto": "6.7.1 Defectos en características y actuación de los dispositivos de parada en niveles extremos (L)" 
+            },
+            {
+              "id": 371,
+              "defecto": "6.7.2 Defectos en características y actuación de los dispositivos de parada en niveles extremos (G)" 
+            }
+          ]
+        },
+        {
+          "id": 92,
+          "nombre": "Existencia y actuación de los dispositivos eléctricos de seguridad final de recorrido",
+          "codigo": "6.8",
+          "comprobacionesId": 6,
+          "defectosDetalle": [
+            {
+              "id": 372,
+              "defecto": "6.8.1 Deficiente actuación de los dispositivos de seguridad de final de recorrido (G)" 
+            },
+            {
+              "id": 373,
+              "defecto": "6.8.2 Inexistencia de dispositivos de seguridad de final de recorrido (M)" 
+            }
+          ]
+        },
+        {
+          "id": 93,
+          "nombre": "Otros defectos",
+          "codigo": "6.9",
+          "comprobacionesId": 6,
+          "defectosDetalle": [
+            {
+              "id": 374,
+              "defecto": "6.9.1 Otros (leves) (L)" 
+            },
+            {
+              "id": 375,
+              "defecto": "6.9.2 Otros (graves) (G)" 
+            },
+            {
+              "id": 376,
+              "defecto": "6.9.3 Otros (muy graves) (M)" 
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "nombre": "Holguras entre cabina, paredes de los accesos y entre cabina, contrapeso o masa de equilibrado",
+      "codigo": "7",
+      "parentId": null,
+      "comprobacionesDetalle": [
+        {
+          "id": 94,
+          "nombre": "Holguras en ascensores autorizados sin puertas de cabina (umbral de cabina recinto/dintel cabina recinto)",
+          "codigo": "7.1",
+          "comprobacionesId": 7,
+          "defectosDetalle": [
+            {
+              "id": 377,
+              "defecto": "7.1.1 Holguras cabina-recinto inferiores a las reglamentarias en ascensores sin puerta en cabina (especificar) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 95,
+          "nombre": "Distancias puerta cabina recinto y puertas de acceso,/pisadera cabina accesos",
+          "codigo": "7.2",
+          "comprobacionesId": 7,
+          "defectosDetalle": [
+            {
+              "id": 378,
+              "defecto": "7.2.1 Holguras cabina-recinto superiores a las reglamentarias en ascensores con puerta en cabina (especificar) (L)" 
+            },
+            {
+              "id": 379,
+              "defecto": "7.2.2 Holguras cabina-recinto superiores a las reglamentarias en ascensores con puerta en cabina (especificar) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 96,
+          "nombre": "Distancia contrapeso - recinto",
+          "codigo": "7.3",
+          "comprobacionesId": 7,
+          "defectosDetalle": [
+            {
+              "id": 380,
+              "defecto": "7.3.1 Holguras contrapeso-recinto inferiores a las reglamentarias (L)" 
+            },
+            {
+              "id": 381,
+              "defecto": "7.3.2 Holguras contrapeso-recinto inferiores a las reglamentarias (G)" 
+            }
+          ]
+        },
+        {
+          "id": 97,
+          "nombre": "Distancia cabina contrapeso/masa de equilibrado",
+          "codigo": "7.4",
+          "comprobacionesId": 7,
+          "defectosDetalle": [
+            {
+              "id": 382,
+              "defecto": "7.4.1 Holguras cabina-contrapeso o masa equilibrado inferiores a las reglamentarias (G)" 
+            },
+            {
+              "id": 383,
+              "defecto": "7.4.2 No existe o no funciona sistema de guiado de emergencia en cabina y contrapeso ante un fallo de guiado normal, por aplicación de la Norma UNE-EN 81-21 (especificar) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 98,
+          "nombre": "Otros defectos",
+          "codigo": "7.5",
+          "comprobacionesId": 7,
+          "defectosDetalle": [
+            {
+              "id": 384,
+              "defecto": "7.5.1 Otros (leves) (L)" 
+            },
+            {
+              "id": 385,
+              "defecto": "7.5.2 Otros (graves) (G)" 
+            },
+            {
+              "id": 386,
+              "defecto": "7.5.3 Otros (muy graves) (M)" 
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "nombre": "Máquina",
+      "codigo": "8",
+      "parentId": null,
+      "comprobacionesDetalle": [
+        {
+          "id": 99,
+          "nombre": "Características reglamentarias de los sistemas de frenado",
+          "codigo": "8.1",
+          "comprobacionesId": 8,
+          "defectosDetalle": [
+            {
+              "id": 387,
+              "defecto": "8.1.1 Componente mecánicos del freno no están duplicados (G)" 
+            },
+            {
+              "id": 388,
+              "defecto": "8.1.2 Componente mecánicos del freno no están duplicados (M)" 
+            },
+            {
+              "id": 389,
+              "defecto": "8.1.3 La alimentación del freno (A.E.) o la parada de la máquina (A.H.) no cumple requisitos reglamentarios (especificar) (G)" 
+            },
+            {
+              "id": 390,
+              "defecto": "8.1.4 La alimentación del freno (A.E.) o la parada de la máquina (A.H.) no cumple requisitos reglamentarios (especificar) (M)" 
+            }
+          ]
+        },
+        {
+          "id": 100,
+          "nombre": "Estado mecanismos del freno (en A.E.)",
+          "codigo": "8.2",
+          "comprobacionesId": 8,
+          "defectosDetalle": [
+            {
+              "id": 391,
+              "defecto": "8.2.1 Existencia de desgaste excesivo de guarniciones de freno (G)" 
+            },
+            {
+              "id": 392,
+              "defecto": "8.2.2 Existencia de contacto metálico entre zapatas y tambor o disco del freno electromecánico (M)" 
+            },
+            {
+              "id": 393,
+              "defecto": "8.2.3 Tambor de freno rayado o con desperfectos (L)" 
+            },
+            {
+              "id": 394,
+              "defecto": "8.2.4 Tambor de freno rayado o con desperfectos (G)" 
+            },
+            {
+              "id": 395,
+              "defecto": "8.2.5 Oxidación o mala conservación en mecanismos de freno que pueden disminuir la eficiencia de frenado (especificar) (G)" 
+            },
+            {
+              "id": 396,
+              "defecto": "8.2.6 Fuerte corrosión, fisuras, desgastes excesivos o resortes rotos en mecanismos de freno que puedan comprometer su funcionamiento (especificar) (M)" 
+            },
+            {
+              "id": 397,
+              "defecto": "8.2.7 Existencia de aceite en la guarnición del freno que puede disminuir la eficacia de frenado (G)" 
+            }
+          ]
+        },
+        {
+          "id": 101,
+          "nombre": "Prueba funcionamiento freno o parada del ascensor",
+          "codigo": "8.3",
+          "comprobacionesId": 8,
+          "defectosDetalle": [
+            {
+              "id": 398,
+              "defecto": "8.3.1 Funcionamiento incorrecto del freno o de los dispositivos de parada del ascensor (M)" 
+            },
+            {
+              "id": 399,
+              "defecto": "8.3.2 Ausencia de frenado (M)" 
+            },
+            {
+              "id": 400,
+              "defecto": "8.3.3 Imposibilidad de hacer la prueba de frenada (G)" 
+            },
+            {
+              "id": 401,
+              "defecto": "8.3.4 Imposibilidad de hacer la prueba de cada uno de los frenos de manera independiente (UNE-EN 81-20) (G)" 
+            },
+            {
+              "id": 402,
+              "defecto": "8.3.5 Uno solo de los frenos no es capaz de parar y mantener parada la cabina (UNE-EN 81-20) (M)" 
+            }
+          ]
+        },
+        {
+          "id": 102,
+          "nombre": "Existencia y funcionamiento de la maniobra de emergencia.",
+          "codigo": "8.4",
+          "comprobacionesId": 8,
+          "defectosDetalle": [
+            {
+              "id": 403,
+              "defecto": "8.4.1 Inexistencia o mal funcionamiento de los medios de emergencia necesarios para llevar la cabina a planta en una maniobra de rescate (de accionamiento manual o eléctricos) (G)" 
+            },
+            {
+              "id": 404,
+              "defecto": "8.4.2 Características inadecuadas de los medios de emergencia para la maniobra de rescate (G)" 
+            },
+            {
+              "id": 405,
+              "defecto": "8.4.3 Inexistencia o mal funcionamiento de la monitorización de los medios de accionamiento manual desmontables (G)" 
+            },
+            {
+              "id": 406,
+              "defecto": "8.4.4 Falta de medios para llevar cabina a planta cuando haya equilibrio de pesos entre cabina y contrapeso (UNE-EN 81-20) (G)" 
+            },
+            {
+              "id": 407,
+              "defecto": "8.4.5 No existe control de la posición de la cabina desde el espacio de maquinaria (para maniobra de rescate) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 103,
+          "nombre": "Estado general y funcionamiento de la máquina",
+          "codigo": "8.5",
+          "comprobacionesId": 8,
+          "defectosDetalle": [
+            {
+              "id": 408,
+              "defecto": "8.5.1 Existencia de holguras excesivas en reductor (G)" 
+            },
+            {
+              "id": 409,
+              "defecto": "8.5.2 Pérdidas de aceite por juntas o retenes de la máquina (G)" 
+            },
+            {
+              "id": 410,
+              "defecto": "8.5.3 Incorrecto anclaje de la máquina a su base (G)" 
+            },
+            {
+              "id": 411,
+              "defecto": "8.5.4 Incorrecto anclaje de la máquina a su base (M)" 
+            },
+            {
+              "id": 412,
+              "defecto": "8.5.5 Bancadas trabajando a tracción fijadas a la máquina solo con soldadura (M)" 
+            }
+          ]
+        },
+        {
+          "id": 104,
+          "nombre": "Existencia y funcionamiento dispositivos de control y seguridad (en A.H.)",
+          "codigo": "8.6",
+          "comprobacionesId": 8,
+          "defectosDetalle": [
+            {
+              "id": 413,
+              "defecto": "8.6.1 Inexistencia de llave de cierre entre cilindro y válvulas (en cuarto de máquinas) (G)" 
+            },
+            {
+              "id": 414,
+              "defecto": "8.6.2 Inexistencia de válvula antirretorno entre la bomba y la llave de cierre (G)" 
+            },
+            {
+              "id": 415,
+              "defecto": "8.6.3 Inexistencia o mal funcionamiento de válvula de sobrepresión entre la bomba y la válvula antirretorno (G)" 
+            },
+            {
+              "id": 416,
+              "defecto": "8.6.4 Inexistencia o mal funcionamiento de reductor de caudal o reductor unidireccional (M)" 
+            },
+            {
+              "id": 417,
+              "defecto": "8.6.5 Inexistencia o mal estado del manómetro del grupo impulsor (G)" 
+            }
+          ]
+        },
+        {
+          "id": 105,
+          "nombre": "Identificación (color amarillo) de poleas de tracción, volantes de maniobra, poleas de freno y piezas móviles análogas",
+          "codigo": "8.7",
+          "comprobacionesId": 8,
+          "defectosDetalle": [
+            {
+              "id": 418,
+              "defecto": "8.7.1 Inadecuada señalización en color amarillo en piezas móviles (especificar) (L)" 
+            }
+          ]
+        },
+        {
+          "id": 106,
+          "nombre": "Existencia protecciones en piezas giratorias accesibles con peligro",
+          "codigo": "8.8",
+          "comprobacionesId": 8,
+          "defectosDetalle": [
+            {
+              "id": 419,
+              "defecto": "8.8.1 Falta protección en piezas giratorias accesibles (especificar) (L)" 
+            },
+            {
+              "id": 420,
+              "defecto": "8.8.2 Falta protección en piezas giratorias accesibles (especificar) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 107,
+          "nombre": "Existencia y funcionamiento doble sistema en serie para corte de corriente y control parada (en A.E.)",
+          "codigo": "8.9",
+          "comprobacionesId": 8,
+          "defectosDetalle": [
+            {
+              "id": 421,
+              "defecto": "8.9.1 Inexistencia de dos sistemas en serie de corte de corriente (G)" 
+            },
+            {
+              "id": 422,
+              "defecto": "8.9.2 Funcionamiento incorrecto de algún contactor en doble sistema para corte de corriente (G)" 
+            }
+          ]
+        },
+        {
+          "id": 108,
+          "nombre": "Existencia y funcionamiento dispositivo control no arranque máquina o deslizamiento cables sobre la polea motriz",
+          "codigo": "8.10",
+          "comprobacionesId": 8,
+          "defectosDetalle": [
+            {
+              "id": 423,
+              "defecto": "8.10.1 No funciona el dispositivo de parada por fallo en el arranque de la máquina o deslizamiento de los cables (G)" 
+            }
+          ]
+        },
+        {
+          "id": 109,
+          "nombre": "Verificación precisión nivel de parada de cabina",
+          "codigo": "8.11",
+          "comprobacionesId": 8,
+          "defectosDetalle": [
+            {
+              "id": 424,
+              "defecto": "8.11.1 Precisión de parada y nivelación de cabina respecto al nivel de piso, superior al valor reglamentario (L)" 
+            },
+            {
+              "id": 425,
+              "defecto": "8.11.2 Precisión de parada y nivelación de cabina respecto al nivel de piso, superior al valor reglamentario (G)" 
+            }
+          ]
+        },
+        {
+          "id": 110,
+          "nombre": "Existencia y funcionamiento interruptor de parada en máquina (cuando aplica)",
+          "codigo": "8.12",
+          "comprobacionesId": 8,
+          "defectosDetalle": [
+            {
+              "id": 426,
+              "defecto": "8.12.1 No existe o no funciona el dispositivo de parada en la máquina del ascensor (G)" 
+            }
+          ]
+        },
+        {
+          "id": 111,
+          "nombre": "Otros defectos",
+          "codigo": "8.13",
+          "comprobacionesId": 8,
+          "defectosDetalle": [
+            {
+              "id": 427,
+              "defecto": "8.13.1 Otros (leves) (L)" 
+            },
+            {
+              "id": 428,
+              "defecto": "8.13.2 Otros (graves) (G)" 
+            },
+            {
+              "id": 429,
+              "defecto": "8.13.3 Otros (muy graves) (M)" 
+            }
+          ]
+        }
+      ]
+      
+    },
+    {
+      "id": 9,
+      "nombre": "Ascensores sin cuarto de máquinas",
+      "codigo": "9",
+      "parentId": null,
+      "comprobacionesDetalle": [],
+      "children":[
+        {
+          "id": 10,
+          "nombre": "Sin marcado CE",
+          "codigo": "9.1",
+          "comprobacionesId": 9,
+          "comprobacionesDetalle": [],
+          "children":[
+          {
+            "id": 11,
+            "nombre": "Con máquina en parte superior del hueco",
+            "codigo": "9.1.a" ,
+            "comprobacionesId": 10,   
+            "comprobacionesDetalle": [
+              {
+                "id": 112,
+                "nombre": "Requisitos aplicables cuando techo cabina se utiliza como plataforma de trabajo (superficie mínima de trabajo y bloqueo mecánico de cabina)",
+                "codigo": "9.1.a.1",
+                "comprobacionesId": 11,
+                "defectosDetalle": [
+                  {
+                    "id": 430,
+                    "defecto": "9.1.a.1.1 La superficie de trabajo en techo cabina es menor de 0,5m x 0,6m (G)"
+                  },
+                  {
+                    "id": 431,
+                    "defecto": "9.1.a.1.2 No existe bloqueo mecánico de cabina, mediante cerrojo (G)"
+                  },
+                  {
+                    "id": 432,
+                    "defecto": "9.1.a.1.3 El accionamiento del dispositivo de bloqueo de la cabina no es manual (L)"
+                  },
+                  {
+                    "id": 433,
+                    "defecto": "9.1.a.1.4 No dispone de instrucciones del dispositivo de bloqueo próximas (L)"
+                  },
+                  {
+                    "id": 434,
+                    "defecto": "9.1.a.1.5 No dispone de instrucciones del dispositivo de bloqueo próximas (G)"
+                  },
+                  {
+                    "id": 435,
+                    "defecto": "9.1.a.1.6 El accionamiento del dispositivo de bloqueo no dispone de control mediante un dispositivo eléctrico de seguridad (L)"
+                  },
+                  {
+                    "id": 436,
+                    "defecto": "9.1.a.1.7 El accionamiento del dispositivo de bloqueo no dispone de control mediante un dispositivo eléctrico de seguridad (G)"
+                  },
+                  {
+                    "id": 437,
+                    "defecto": "9.1.a.1.8 Con dispositivo de bloqueo accionado, el techo de cabina se sitúa a una altura superior de 0,8 m por encima del nivel del rellano del piso (G)"
+                  }
+                ]
+              },
+              {
+                "id": 113,
+                "nombre": "Existencia bloqueo mecánico de cabina o contrapeso también cuando se utiliza equipamiento específico distinto al techo de cabina (por ejemplo plataforma)",
+                "codigo": "9.1.a.2",
+                "comprobacionesId": 11,
+                "defectosDetalle": [
+                  {
+                    "id": 438,
+                    "defecto": "9.1.a.2.1 No existe bloqueo mecánico de la cabina o contrapeso (L)"
+                  },
+                  {
+                    "id": 439,
+                    "defecto": "9.1.a.2.2 No existe bloqueo mecánico de la cabina o contrapeso (G)"
+                  }
+                ]
+              },
+              {
+                "id": 114,
+                "nombre": "Seguridad y visibilidad permanente de la máquina desde el lugar donde se realizan las verificaciones y pruebas",
+                "codigo": "9.1.a.3",
+                "comprobacionesId": 11,
+                "defectosDetalle": [
+                  {
+                    "id": 440,
+                    "defecto": "9.1.a.3.1 No se ve la máquina desde el lugar donde se deben realizan las pruebas (L)"
+                  },
+                  {
+                    "id": 441,
+                    "defecto": "9.1.a.3.2 No es seguro el lugar desde donde se realizan las pruebas (G)"
+                  }
+                ]
+              },
+              {
+                "id": 115,
+                "nombre": "Existencia y características armario de maniobra (protección contra manipulación ajena y de elementos en tensión, zona libre enfrente)",
+                "codigo": "9.1.a.4",
+                "comprobacionesId": 11,
+                "defectosDetalle": [
+                  {
+                    "id": 442,
+                    "defecto": "9.1.a.4.1 El armario de maniobra no está suficientemente protegido contra cualquier manipulación de personas ajenas al servicio del ascensor (G)"
+                  },
+                  {
+                    "id": 443,
+                    "defecto": "9.1.a.4.2 Con puerta abierta del cuadro de maniobra, no existen protecciones IP 2X de elementos con tensión accesibles a personal no autorizado (G)"
+                  },
+                  {
+                    "id": 444,
+                    "defecto": "9.1.a.4.3 Frente al armario de maniobra, no existe una zona libre de obstáculos de 0,70 m de anchura por 1 m de profundidad (L)"
+                  }
+                ]
+              },
+              {
+                "id": 116,
+                "nombre": "Existencia y características rodapié en perímetro plataforma de trabajo o techo cabina usado como plataforma de trabajo",
+                "codigo": "9.1.a.5",
+                "comprobacionesId": 11,
+                "defectosDetalle": [
+                  {
+                    "id": 445,
+                    "defecto": "9.1.a.5.1 No existe rodapié en perímetro de techo de cabina o plataforma de trabajo (G)"
+                  },
+                  {
+                    "id": 446,
+                    "defecto": "9.1.a.5.2 El rodapié del techo de cabina o plataforma de trabajo no tiene las dimensiones adecuadas (L)"
+                  }
+                ]
+              },
+              {
+                "id": 117,
+                "nombre": "Existencia y nivel iluminación normal y de emergencia en zonas de trabajo (máquina, poleas, armario eléctrico de control, etc.)",
+                "codigo": "9.1.a.6",
+                "comprobacionesId": 11,
+                "defectosDetalle": [
+                  {
+                    "id": 447,
+                    "defecto": "9.1.a.6.1 No existe o es insuficiente la iluminación en zonas de trabajo (L)"
+                  },
+                  {
+                    "id": 448,
+                    "defecto": "9.1.a.6.2 No existe o es insuficiente la iluminación en zonas de trabajo (G)"
+                  },
+                  {
+                    "id": 449,
+                    "defecto": "9.1.a.6.3 No existe alumbrado de emergencia en zonas de trabajo (L)"
+                  }
+                ]
+              },
+              {
+                "id": 118,
+                "nombre": "Existencia punto suspensión de carga en techo hueco con indicación carga máx.",
+                "codigo": "9.1.a.7",
+                "comprobacionesId": 11,
+                "defectosDetalle": [
+                  {
+                    "id": 450,
+                    "defecto": "9.1.a.7.1 No existen puntos de suspensión adecuados en el techo del hueco (L)"
+                  },
+                  {
+                    "id": 451,
+                    "defecto": "9.1.a.7.2 No se especifica la carga máxima de utilización de los puntos de suspensión en el techo del hueco (L)"
+                  }
+                ]
+              },
+              {
+                "id": 119,
+                "nombre": "Existencia y características barandilla permanente en plataforma de trabajo o techo cabina usado como plataforma de trabajo, con riesgo de caída",
+                "codigo": "9.1.a.8",
+                "comprobacionesId": 11,
+                "defectosDetalle": [
+                  {
+                    "id": 452,
+                    "defecto": "9.1.a.8.1 No se dispone o no es adecuada la barandilla sobre el techo de cabina o plataforma (G)"
+                  }
+                ]
+              },
+              {
+                "id": 120,
+                "nombre": "Características particulares y funcionamiento limitador de velocidad",
+                "codigo": "9.1.a.9",
+                "comprobacionesId": 11,
+                "defectosDetalle": [
+                  {
+                    "id": 453, 
+                    "defecto": "9.1.a.9.1 El limitador no es accesible desde techo de cabina o foso (G)"
+                  },
+                  {
+                    "id": 454,
+                    "defecto": "9.1.a.9.2 La actuación del limitador no es posible mediante telemando o dispositivo análogo (G)"
+                  },
+                  {
+                    "id": 455,
+                    "defecto": "9.1.a.9.3 El mecanismo de accionamiento del limitador está al alcance de personal no autorizado (G)"
+                  },
+                  {
+                    "id": 456,
+                    "defecto": "9.1.a.9.4 El limitador no vuelve a su posición normal de funcionamiento tras su desenclavamiento (L)"
+                  }
+                ]
+              },
+              {
+                "id": 121,
+                "nombre": "Existencia y características particulares maniobra de emergencia",
+                "codigo": "9.1.a.10",
+                "comprobacionesId": 11,
+                "defectosDetalle": [
+                  {
+                    "id": 457,
+                    "defecto": "9.1.a.10.1 No existe maniobra de emergencia o no es reglamentaria (G)"
+                  },
+                  {
+                    "id": 458,
+                    "defecto": "9.1.a.10.2 La maniobra de emergencia no es realizable desde el exterior del hueco (G)"
+                  },
+                  {
+                    "id": 459,
+                    "defecto": "9.1.a.10.3 La maniobra de emergencia no puede alimentarse mediante batería de emergencia o circuito de reserva permanente (G)"
+                  },
+                  {
+                    "id": 460,
+                    "defecto": "9.1.a.10.4 La maniobra de emergencia no permite los movimientos de cabina tanto hacia arriba como hacia abajo (G)"
+                  },
+                  {
+                    "id": 461,
+                    "defecto": "9.1.a.10.5 No se observa la ubicación de la cabina en zona de desenclavamiento de puertas (L)"
+                  },
+                  {
+                    "id": 462,
+                    "defecto": "9.1.a.10.6 No existen indicaciones de rescate o son ilegibles o incompletas (especificar) (L)"
+                  }
+                ]
+              },
+              {
+                "id": 122,
+                "nombre": "Existencia y funcionamiento interruptor corte alimentación ascensor durante operaciones maniobras emergencia o mantenimiento",
+                "codigo": "9.1.a.11",
+                "comprobacionesId": 11,
+                "defectosDetalle": [
+                  {
+                    "id": 463,
+                    "defecto": "9.1.a.11.1 No existe interruptor de corte eléctrico junto a dispositivo de la maniobra de emergencia (G)"
+                  }
+                ]
+              },
+              {
+                "id": 123,
+                "nombre": "Existencia cartel e instrucciones rescate sobre armario maniobra",
+                "codigo": "9.1.a.12",
+                "comprobacionesId": 11,
+                "defectosDetalle": [
+                  {
+                    "id": 464,
+                    "defecto": "9.1.a.12.1 Inexistencia de cartel de prohibición acceso en armario de control (L)"
+                  },
+                  {
+                    "id": 465,
+                    "defecto": "9.1.a.12.2 No existen instrucciones de rescate (L)"
+                  }
+                ]
+              },
+              {
+                "id": 124,
+                "nombre": "Posibilidad realización pruebas y verificaciones desde el exterior hueco con el armario de maniobra G",
+                "codigo": "9.1.a.13",
+                "comprobacionesId": 11,
+                "defectosDetalle": [
+                  {
+                    "id": 466,
+                    "defecto": "9.1.a.13.1 Desde el exterior del hueco no es posible efectuar todos los controles y pruebas del ascensor (G)"
+                  }
+                ]
+              },
+
+              {
+                "id": 125,
+                "nombre": "Resistencia al fuego puerta piso con armario maniobra adosado",
+                "codigo": "9.1.a.14",
+                "comprobacionesId": 11,
+                "defectosDetalle": [
+                  {
+                    "id": 467,
+                    "defecto": "9.1.a.14.1 No se dispone de certificado de la resistencia al fuego conjunto puerta de piso con armario adosado (L)"
+                  },
+                  {
+                    "id": 468,
+                    "defecto": "9.1.a.14.2 No se dispone de certificado de la resistencia al fuego conjunto puerta de piso con armario adosado (G)"
+                  }
+                ]
+              },
+              {
+                "id": 126,
+                "nombre": "Existencia, características y actuación de la protección eléctrica adecuada al tipo de red eléctrica",
+                "codigo": "9.1.a.15",
+                "comprobacionesId": 11,
+                "defectosDetalle": [
+                  {
+                    "id": 469,
+                    "defecto": "9.1.a.15.1 Protecciones eléctricas no adecuadas/no funcionan correctamente (especificar) (L)"
+                  },
+                  {
+                    "id": 470,
+                    "defecto": "9.1.a.15.2 Protecciones eléctricas no adecuadas/no funcionan correctamente (especificar) (G)"
+                  },
+                  {
+                    "id": 471,
+                    "defecto": "9.1.a.15.3 Protección diferencial no identificada y/o no accesible (especificar) (L)"
+                  }
+                ]
+              },
+              {
+                "id": 127,
+                "nombre": "Estado general equipo eléctrico ascensor (protección partes activas, conexión a tierra, protección fallo o inversión de fase..)",
+                "codigo": "9.1.a.16",
+                "comprobacionesId": 11,
+                "defectosDetalle": [
+                  {
+                    "id": 472,
+                    "defecto": "9.1.a.16.1 Partes en tensión no protegidas adecuadamente en (especificar) (G)"
+                  },
+                  {
+                    "id": 473,
+                    "defecto": "9.1.a.16.2 Carece de puesta a tierra en: (especificar) (G)"
+                  },
+                  {
+                    "id": 474,
+                    "defecto": "9.1.a.16.3 Inexistencia del dispositivo de protección por fallo o inversión de fase o existencia de situación peligrosa en caso de cambio de fase. (especificar) (G)"
+                  },
+                  {
+                    "id": 475,
+                    "defecto": "9.1.a.16.4 Falta contactor de seguridad en motores de una velocidad (G)"
+                  },
+                  {
+                    "id": 476,
+                    "defecto": "9.1.a.16.5 Fusibles/relés/contactores/cableado/ ...(especificar): deteriorados/en mal estado (L)"
+                  },
+                  {
+                    "id": 477,
+                    "defecto": "9.1.a.16.6 Fusibles/relés/contactores/cableado/ ...(especificar): deteriorados/en mal estado (G)"
+                  }
+                ]
+              },
+              {
+                "id": 128,
+                "nombre": "Otros defectos",
+                "codigo": "9.1.a.17",
+                "comprobacionesId": 11,
+                "defectosDetalle": [
+                  {
+                    "id": 478,
+                    "defecto": "9.1.a.17.1 Otros (leves) (L)"
+                  },
+                  {
+                    "id": 479,
+                    "defecto": "9.1.a.17.2 Otros (graves) (G)"
+                  },
+                  {
+                    "id": 480,
+                    "defecto": "9.1.a.17.3 Otros (muy graves) (M)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 12,
+            "nombre": "Con máquina en foso",
+            "codigo": "9.1.b" ,
+            "comprobacionesId": 10, 
+            "comprobacionesDetalle": [
+              {
+                "id": 129,
+                "nombre": "Características (visibilidad y fijación de la máquina, superficie) del foso utilizado como lugar de trabajo",
+                "codigo": "9.1.b.1",
+                "comprobacionesId": 12,
+                "defectosDetalle": [
+                  {
+                    "id": 481,
+                    "defecto": "9.1.b.1.1 La superficie de trabajo en el foso es menor de 0,5m x 0,6m (L)"
+                  },
+                  {
+                    "id": 482,
+                    "defecto": "9.1.b.1.2 Desde el foso la máquina no es totalmente visible o no está fijada con suficiente seguridad (L)"
+                  },
+                  {
+                    "id": 483,
+                    "defecto": "9.1.b.1.3 Desde el foso la máquina no es totalmente visible o no está fijada con suficiente seguridad (G)"
+                  }
+                ]
+              },
+              {
+                "id": 130,
+                "nombre": "Existencia manual instrucciones acceso personas, en cuadro y foso",
+                "codigo": "9.1.b.2",
+                "comprobacionesId": 12,
+                "defectosDetalle": [
+                  {
+                    "id": 484,
+                    "defecto": "9.1.b.2.1 No existe manual de instrucciones o faltan diagramas en cuadro o foso (L)"
+                  }
+                ]
+              },
+              {
+                "id": 131,
+                "nombre": "Condiciones particulares cuadro de maniobra (ubicación, instrucciones), polea tractora (protección) y limitador de velocidad (comprobación actuación a distancia)",
+                "codigo": "9.1.b.3",
+                "comprobacionesId": 12,
+                "defectosDetalle": [
+                  {
+                    "id": 485,
+                    "defecto": "9.1.b.3.1 El cuadro de maniobra no es accesible desde el exterior del hueco (L)"
+                  },
+                  {
+                    "id": 486,
+                    "defecto": "9.1.b.3.2 El cuadro de maniobra no es accesible desde el exterior del hueco (G)"
+                  },
+                  {
+                    "id": 487,
+                    "defecto": "9.1.b.3.3 La polea de tracción no está convenientemente protegida (L)"
+                  },
+                  {
+                    "id": 488,
+                    "defecto": "9.1.b.3.4 La polea de tracción no está convenientemente protegida (G)"
+                  },
+                  {
+                    "id": 489,
+                    "defecto": "9.1.b.3.5 No existe manual de mantenimiento o las instrucciones de rescate en cuadro de maniobra (L)"
+                  },
+                  {
+                    "id": 490,
+                    "defecto": "9.1.b.3.6 No existe manual de mantenimiento o las instrucciones de rescate en cuadro de maniobra (G)"
+                  },
+                  {
+                    "id": 491,
+                    "defecto": "9.1.b.3.7 No es posible comprobar funcionamiento del limitador desde fuera del hueco (G)"
+                  }
+                ]
+              },
+              {
+                "id": 132,
+                "nombre": "Existencia punto suspensión de carga en hueco con indicación carga máx.",
+                "codigo": "9.1.b.4",
+                "comprobacionesId": 12,
+                "defectosDetalle": [
+                  {
+                    "id": 492,
+                    "defecto": "9.1.b.4.1 En el hueco no existe punto adecuado para la suspensión de material (L)"
+                  },
+                  {
+                    "id": 493,
+                    "defecto": "9.1.b.4.2 No se especifica la carga máxima de utilización del punto de suspensión de carga en hueco (L)"
+                  }
+                ]
+              },
+              {
+                "id": 133,
+                "nombre": "Resistencia bancada y fijación a máquina",
+                "codigo": "9.1.b.5",
+                "comprobacionesId": 12,
+                "defectosDetalle": [
+                  {
+                    "id": 494,
+                    "defecto": "9.1.b.5.1 Bancada sin resistencia adecuada (G)"
+                  },
+                  {
+                    "id": 495,
+                    "defecto": "9.1.b.5.2 Maquina sujeta a bancada solo mediante soldadura (M)"
+                  }
+                ]
+              },
+              {
+                "id": 134,
+                "nombre": "Características suelo foso",
+                "codigo": "9.1.b.6",
+                "comprobacionesId": 12,
+                "defectosDetalle": [
+                  {
+                    "id": 496,
+                    "defecto": "9.1.b.6.1 Suelo del foso deslizante o con manchas de aceite (L)"
+                  }
+                ]
+              },
+              {
+                "id": 135,
+                "nombre": "Ruido anormal",
+                "codigo": "9.1.b.7",
+                "comprobacionesId": 12,
+                "defectosDetalle": [
+                  {
+                    "id": 497,
+                    "defecto": "9.1.b.7.1 Ruidos anormales procedentes de la instalación (L)"
+                  }
+                ]
+              },
+              {
+                "id": 136,
+                "nombre": "Características armario de maniobra (protección contra manipulación ajena y de elementos en tensión, zona libre enfrente, instrucciones,..), bloqueo cabina y protección de contrapeso en foso",
+                "codigo": "9.1.b.8",
+                "comprobacionesId": 12,
+                "defectosDetalle": [
+                  {
+                    "id": 498,
+                    "defecto": "9.1.b.8.1 El armario no está suficientemente protegido contra cualquier manipulación de personas ajenas al servicio del ascensor (G)"
+                  },
+                  {
+                    "id": 499,
+                    "defecto": "9.1.b.8.2 Con puerta abierta, no existen protecciones IP 2X de las partes en tensión accesibles a personal no autorizado (G)"
+                  },
+                  {
+                    "id": 500,
+                    "defecto": "9.1.b.8.3 No se dispone de separador desplegable frente al armario de maniobra, durante las operaciones de mantenimiento y control (armario abierto) (L)"
+                  },
+                  {
+                    "id": 501,
+                    "defecto": "9.1.b.8.4 Frente al armario, no existe una zona libre de obstáculos de 0,70 m de anchura por1 m de profundidad (L)"
+                  },
+                  {
+                    "id": 502,
+                    "defecto": "9.1.b.8.5 La cabina no dispone de sistema de enclavamiento mecánico durante las operaciones de mantenimiento (G)"
+                  },
+                  {
+                    "id": 503,
+                    "defecto": "9.1.b.8.6 El contrapeso no está convenientemente protegido en el foso (G)"
+                  },
+                  {
+                    "id": 504,
+                    "defecto": "9.1.b.8.7 No existen instrucciones de acceso a foso (L)"
+                  }
+                ]
+              },
+              {
+                "id": 137,
+                "nombre": "Existencia y características medios acceso a foso",
+                "codigo": "9.1.b.9",
+                "comprobacionesId": 12,
+                "defectosDetalle": [
+                  {
+                    "id": 505,
+                    "defecto": "9.1.b.9.1 No existe escalera de acceso al foso o no es adecuada (G)"
+                  }
+                ]
+              },
+              {
+                "id": 138,
+                "nombre": "Nivel iluminación normal y de emergencia en zonas de trabajo (máquina, poleas, armario eléctrico de control, etc.)",
+                "codigo": "9.1.b.10",
+                "comprobacionesId": 12,
+                "defectosDetalle": [
+                  {
+                    "id": 506,
+                    "defecto": "9.1.b.10.1 Iluminación insuficiente en zonas de trabajo (G)"
+                  },
+                  {
+                    "id": 507,
+                    "defecto": "9.1.b.10.2 No existe iluminación en zonas de trabajo (G)"
+                  },
+                  {
+                    "id": 508,
+                    "defecto": "9.1.b.10.3 No existe alumbrado de emergencia en zonas de trabajo (L)"
+                  }
+                ]
+              },
+              {
+                "id": 139,
+                "nombre": "Procedimientos trabajo para mantenimiento y sustitución máquina y material",
+                "codigo": "9.1.b.11",
+                "comprobacionesId": 12,
+                "defectosDetalle": [
+                  {
+                    "id": 509,
+                    "defecto": "9.1.b.11.1 No existen puntos de sujeción adecuados para operaciones de mantenimiento o reparación (L)"
+                  },
+                  {
+                    "id": 510,
+                    "defecto": "9.1.b.11.2 No existen procedimientos o instrucciones de trabajo adecuados para mantenimiento (L)"
+                  }
+                ]
+              },
+              {
+                "id": 140,
+                "nombre": "Resistencia al fuego puerta piso con armario maniobra adosado",
+                "codigo": "9.1.b.12",
+                "comprobacionesId": 12,
+                "defectosDetalle": [
+                  {
+                    "id": 511,
+                    "defecto": "9.1.b.12.1 No se dispone de certificado de la resistencia al fuego conjunto puerta con armario adosado (L)"
+                  }
+                ]
+              },
+              {
+                "id": 141,
+                "nombre": "Características y funcionamiento limitador de velocidad",
+                "codigo": "9.1.b.13",
+                "comprobacionesId": 12,
+                "defectosDetalle": [
+                  {
+                    "id": 512,
+                    "defecto": "9.1.b.13.1 El limitador no es accesible desde techo de cabina o foso (G)"
+                  },
+                  {
+                    "id": 513,
+                    "defecto": "9.1.b.13.2 La actuación del limitador no es posible mediante telemando o dispositivo análogo (G)"
+                  },
+                  {
+                    "id": 514,
+                    "defecto": "9.1.b.13.3 El mecanismo de telemando puede estar al alcance de personal no autorizado (L)"
+                  },
+                  {
+                    "id": 515,
+                    "defecto": "9.1.b.13.4 El limitador no vuelve a su posición normal de funcionamiento (L)"
+                  }
+                ]
+              },
+              {
+                "id": 142,
+                "nombre": "Existencia y características particulares maniobra de emergencia",
+                "codigo": "9.1.b.14",
+                "comprobacionesId": 12,
+                "defectosDetalle": [
+                  {
+                    "id": 516,
+                    "defecto": "9.1.b.14.1 No existe maniobra de emergencia o no es reglamentaria (G)"
+                  },
+                  {
+                    "id": 517,
+                    "defecto": "9.1.b.14.2 La maniobra de emergencia no es realizable desde el exterior del hueco (L)"
+                  },
+                  {
+                    "id": 518,
+                    "defecto": "9.1.b.14.3 La maniobra de emergencia no dispone de sistema visual o acústico de superación de la velocidad (L)"
+                  },
+                  {
+                    "id": 519,
+                    "defecto": "9.1.b.14.4 No visible sentido movimiento y/o ubicación cabina en zona desenclavamiento puertas (L)"
+                  }
+                ]
+              },
+              {
+                "id": 143,
+                "nombre": "Existencia y funcionamiento interruptor corte alimentación ascensor durante operaciones maniobras emergencia o mantenimiento",
+                "codigo": "9.1.b.15",
+                "comprobacionesId": 12,
+                "defectosDetalle": [
+                  {
+                    "id": 520,
+                    "defecto": "9.1.b.15.1 No existe interruptor de corte eléctrico junto a dispositivo de la maniobra de emergencia o no es accesible (G)"
+                  }
+                ]
+              },
+              {
+                "id": 144,
+                "nombre": "Existencia cartel e instrucciones rescate sobre armario maniobra",
+                "codigo": "9.1.b.16",
+                "comprobacionesId": 12,
+                "defectosDetalle": [
+                  {
+                    "id": 521,
+                    "defecto": "9.1.b.16.1 Inexistencia de cartel de prohibición en armario de control (L)"
+                  },
+                  {
+                    "id": 522,
+                    "defecto": "9.1.b.16.2 No existen instrucciones de rescate en armario de control (L)"
+                  }
+                ]
+              },
+              {
+                "id": 145,
+                "nombre": "Posibilidad realización pruebas y verificaciones desde el exterior hueco con el armario de maniobra",
+                "codigo": "9.1.b.17",
+                "comprobacionesId": 12,
+                "defectosDetalle": [
+                  {
+                    "id": 523,
+                    "defecto": "9.1.b.17.1 No es posible efectuar todos los controles y pruebas del ascensor desde el exterior del hueco (G)"
+                  }
+                ]
+              },
+              {
+                "id": 146,
+                "nombre": "Existencia, características y actuación de la protección eléctrica adecuada al tipo de red eléctrica",
+                "codigo": "9.1.b.18",
+                "comprobacionesId": 12,
+                "defectosDetalle": [
+                  {
+                    "id": 524,
+                    "defecto": "9.1.b.18.1 Protecciones eléctricas no adecuadas/no funcionan correctamente (especificar) (L)"
+                  },
+                  {
+                    "id": 525,
+                    "defecto": "9.1.b.18.2 Protecciones eléctricas no adecuadas/no funcionan correctamente (especificar) (G)"
+                  },
+                  {
+                    "id": 526,
+                    "defecto": "9.1.b.18.3 Protección diferencial no identificada y/o no accesible (especificar) (L)"
+                  }
+                ]
+              },
+              {
+                "id": 147,
+                "nombre": "Estado general equipo eléctrico ascensor (protección partes activas, conexión a tierra, protección fallo o inversión de fase...)",
+                "codigo": "9.1.b.19",
+                "comprobacionesId": 12,
+                "defectosDetalle": [
+                  {
+                    "id": 527,
+                    "defecto": "9.1.b.19.1 Partes en tensión no protegidas adecuadamente en (especificar) (G)"
+                  },
+                  {
+                    "id": 528,
+                    "defecto": "9.1.b.19.2 Carece de puesta a tierra en: (especificar) (L)"
+                  },
+                  {
+                    "id": 529,
+                    "defecto": "9.1.b.19.3 Inexistencia del dispositivo de protección por fallo o inversión de fase o existencia de situación peligrosa en caso de cambio de fase. (especificar) (L)"
+                  },
+                  {
+                    "id": 530,
+                    "defecto": "9.1.b.19.4 Falta contactor de seguridad en motores de una velocidad (G)"
+                  },
+                  {
+                    "id": 531,
+                    "defecto": "9.1.b.19.5 Fusibles/relés/contactores/cableado/ ...(especificar): deteriorados /en mal estado (L)"
+                  },
+                  {
+                    "id": 532,
+                    "defecto": "9.1.b.19.6 Fusibles/relés/contactores/cableado/ ...(especificar): deteriorados /en mal estado (G)"
+                  }
+                ]
+              },
+              {
+                "id": 148,
+                "nombre": "Otros defectos",
+                "codigo": "9.1.b.20",
+                "comprobacionesId": 12,
+                "defectosDetalle": [
+                  {
+                    "id": 533,
+                    "defecto": "9.1.b.20.1 Otros (leves) (L)"
+                  },
+                  {
+                    "id": 534,
+                    "defecto": "9.1.b.20.2 Otros (graves) (G)"
+                  },
+                  {
+                    "id": 535,
+                    "defecto": "9.1.b.20.3 Otros (muy graves) (M)"
+                  }
+                ]
+              }
+            ]
+          }]
+        },
+        {
+          "id": 13,
+          "nombre": "CON MARCADO CE (para ascensores nodiseñados acorde con EN 81-1 y -2 y A2 aplica el apartado 11)",
+          "codigo": "9.2",
+          "comprobacionesId": 9,
+          "comprobacionesDetalle": [],
+          "children":[
+            {
+              "id": 14,
+              "nombre": "Con maquinaria dentro del hueco",
+              "codigo": "9.2.a" ,
+              "comprobacionesId": 13,
+              "comprobacionesDetalle": [
+                {
+                  "id": 149,
+                  "nombre": "Altura libre en desplazamiento entre zonas de trabajo en hueco",
+                  "codigo": "9.2.a.1",
+                  "comprobacionesId": 14,
+                  "defectosDetalle": [
+                    {
+                      "id": 536,
+                      "defecto": "9.2.a.1.1 Altura libre de movimiento en el interior del hueco de una zona de trabajo a otra es inferior a la reglamentaria. (L)"
+                    }
+                  ]
+                },
+                {
+                  "id": 150,
+                  "nombre": "Altura y dimensiones zonas de trabajo en hueco",
+                  "codigo": "9.2.a.2",
+                  "comprobacionesId": 14,
+                  "defectosDetalle": [
+                    {
+                      "id": 537,
+                      "defecto": "9.2.a.2.1 Dimensiones de la zona de trabajo dentro del hueco no reglamentarias (L)"
+                    }
+                  ]
+                },
+                {
+                  "id": 151,
+                  "nombre": "Distancia vertical protección sobre zonas rotatorias no protegidas de la máquina",
+                  "codigo": "9.2.a.3",
+                  "comprobacionesId": 14,
+                  "defectosDetalle": [
+                    {
+                      "id": 538,
+                      "defecto": "9.2.a.3.1 Distancia libre vertical sobre las zonas rotatorias no protegidas de la máquina no reglamentaria o sin protección adecuada (L)"
+                    }
+                  ]
+                },
+                {
+                  "id": 152,
+                  "nombre": "Características particulares (dispositivo mecánico retención cabina, contacto eléctrico seguridad) con zona de trabajo en interior o techo cabina",
+                  "codigo": "9.2.a.4",
+                  "comprobacionesId": 14,
+                  "defectosDetalle": [
+                    {
+                      "id": 539,
+                      "defecto": "9.2.a.4.1 No existe o no funciona el dispositivo mecánico/eléctrico de retención de cabina (G)"
+                    },
+                    {
+                      "id": 540,
+                      "defecto": "9.2.a.4.2 No se encuentra información acerca del procedimiento de escape o es incompleta o insuficiente, en la documentación del ascensor. (G)"
+                    }
+                  ]
+                },
+                {
+                  "id": 153,
+                  "nombre": "Existencia y funcionamiento sistema coordinación con 2 estaciones de maniobra para inspección",
+                  "codigo": "9.2.a.5",
+                  "comprobacionesId": 14,
+                  "defectosDetalle": [
+                    {
+                      "id": 541,
+                      "defecto": "9.2.a.5.1 El sistema de coordinación entre las estaciones de maniobra de inspección no funciona correctamente o no existe (L)"
+                    },
+                    {
+                      "id": 542,
+                      "defecto": "9.2.a.5.2 El sistema de coordinación entre las estaciones de maniobra de inspección no funciona correctamente o no existe (G)"
+                    }
+                  ]
+                },
+                {
+                  "id": 154,
+                  "nombre": "Características particulares y funcionamiento de puertas y/o trampillas de inspección en paredes de cabina",
+                  "codigo": "9.2.a.6",
+                  "comprobacionesId": 14,
+                  "defectosDetalle": [
+                    {
+                      "id": 543,
+                      "defecto": "9.2.a.6.1 Puertas y/o las trampillas de inspección en paredes de la cabina no adecuadas (especificar) (L)"
+                    },
+                    {
+                      "id": 544,
+                      "defecto": "9.2.a.6.2 No existe contacto eléctrico de seguridad o es inadecuado o no funciona correctamente (especificar) (L)"
+                    },
+                    {
+                      "id": 545,
+                      "defecto": "9.2.a.6.3 No existe contacto eléctrico de seguridad o es inadecuado o no funciona correctamente (especificar) (G)"
+                    }
+                  ]
+                },
+                {
+                  "id": 155,
+                  "nombre": "Condiciones particulares (estación de control, distancias) para la realización de movimientos de la cabina desde el interior con la puerta/trampilla de inspección abierta",
+                  "codigo": "9.2.a.7",
+                  "comprobacionesId": 14,
+                  "defectosDetalle": [
+                    {
+                      "id": 546,
+                      "defecto": "9.2.a.7.1 Ubicación incorrecta de la estación de control de inspección de los movimientos de cabina con puerta/trampilla de inspección abierta (G)"
+                    },
+                    {
+                      "id": 547,
+                      "defecto": "9.2.a.7.2 Distancia libre horizontal de la puerta/trampilla de cabina no adecuada (L)"
+                    }
+                  ]
+                },
+                {
+                  "id": 156,
+                  "nombre": "Condiciones particulares (equipo detención mecánica cabina, dispositivos eléctricos de control) para acceso a maquinaria desde foso con necesidad realización de movimientos de cabina",
+                  "codigo": "9.2.a.8",
+                  "comprobacionesId": 14,
+                  "defectosDetalle": [
+                    {
+                      "id": 548,
+                      "defecto": "9.2.a.8.1 No existe o no está correctamente instalado el equipo de detención mecánica de la cabina (G)"
+                    },
+                    {
+                      "id": 549,
+                      "defecto": "9.2.a.8.2 No existe o no funciona el dispositivo eléctrico de seguridad que impide movimiento de la cabina (G)"
+                    },
+                    {
+                      "id": 550,
+                      "defecto": "9.2.a.8.3 Ubicación no adecuada del dispositivo eléctrico de retorno al servicio normal del ascensor (L)"
+                    },
+                    {
+                      "id": 551,
+                      "defecto": "9.2.a.8.4 No hay disponible abertura reglamentaria o en su defecto, puerta de acceso al foso (UNE-EN 81:20) (L)"
+                    },
+                    {
+                      "id": 552,
+                      "defecto": "9.2.a.8.5 No hay disponible abertura reglamentaria o en su defecto, puerta de acceso al foso (UNE-EN 81:20) (G)"
+                    }
+                  ]
+                },
+                {
+                  "id": 157,
+                  "nombre": "Existencia y características generales (resistencia, barandilla, holguras, estación de control..) y particulares (para plataf. retráctil) cuando se precisa plataforma para el mantenimiento",
+                  "codigo": "9.2.a.9",
+                  "comprobacionesId": 14,
+                  "defectosDetalle": [
+                    {
+                      "id": 553,
+                      "defecto": "9.2.a.9.1 Plataforma de trabajo en hueco no reglamentaria (L)"
+                    },
+                    {
+                      "id": 554,
+                      "defecto": "9.2.a.9.2 No es visible la carga máxima sobre la plataforma (L)"
+                    },
+                    {
+                      "id": 555,
+                      "defecto": "9.2.a.9.3 No existe o no funciona correctamente el dispositivo mecánico enclavamiento cabina y/o dispositivo eléctrico de seguridad asociado (G)"
+                    },
+                    {
+                      "id": 556,
+                      "defecto": "9.2.a.9.4 No existe o no funciona sistema control apertura puertas de acceso a la plataforma sin estar ésta en su posición de trabajo (G)"
+                    },
+                    {
+                      "id": 557,
+                      "defecto": "9.2.a.9.5 Dispositivo eléctrico de control retorno a servicio normal no ubicado en exterior del hueco (L)"
+                    },
+                    {
+                      "id": 558,
+                      "defecto": "9.2.a.9.6 Inexistencia o características no adecuadas de barandilla en plataforma de trabajo (L)"
+                    },
+                    {
+                      "id": 559,
+                      "defecto": "9.2.a.9.7 Holguras y distancias entre plataforma de trabajo y puertas de piso no reglamentarias (L)"
+                    },
+                    {
+                      "id": 560,
+                      "defecto": "9.2.a.9.8 No existe estación de control para mover la cabina desde la plataforma de trabajo (G)"
+                    },
+                    {
+                      "id": 561,
+                      "defecto": "9.2.a.9.9 Dispositivo eléctrico seguridad para control retracción plataforma retráctil no existe o no actúa (G)"
+                    },
+                    {
+                      "id": 562,
+                      "defecto": "9.2.a.9.10 Inexistencia medios adecuados para colocar o retirar la plataforma retráctil de la posición de trabajo (L)"
+                    },
+                    {
+                      "id": 563,
+                      "defecto": "9.2.a.9.11 Posibilidad apertura puerta especial acceso plataforma cuando ésta no está desplegada (G)"
+                    },
+                    {
+                      "id": 564,
+                      "defecto": "9.2.a.9.12 No existen o no funciona accionamiento automático de topes móviles (G)"
+                    }
+                  ]
+                },
+                {
+                  "id": 158,
+                  "nombre": "Características (dimensiones, apertura, cerraduras, control de cierre,..) puertas acceso a zonas de trabajo en interior de hueco",
+                  "codigo": "9.2.a.10",
+                  "comprobacionesId": 14,
+                  "defectosDetalle": [
+                    {
+                      "id": 565,
+                      "defecto": "9.2.a.10.1 Puertas de acceso al interior del hueco no reglamentarias (especificar) (L)"
+                    }
+                  ]
+                },
+                {
+                  "id": 159,
+                  "nombre": "Características del acceso a la maquinaria en el interior del hueco desde una zona de trabajo fuera de él",
+                  "codigo": "9.2.a.11",
+                  "comprobacionesId": 14,
+                  "defectosDetalle": [
+                    {
+                      "id": 566,
+                      "defecto": "9.2.a.11.1 Acceso a la maquinaria en el interior del hueco no reglamentario (especificar) (L)"
+                    }
+                  ]
+                },
+                {
+                  "id": 160,
+                  "nombre": "Ventilación espacio de maquinaria",
+                  "codigo": "9.2.a.12",
+                  "comprobacionesId": 14,
+                  "defectosDetalle": [
+                    {
+                      "id": 567,
+                      "defecto": "9.2.a.12.1 No existe ventilación o no está convenientemente ventilado el espacio de la maquinaria (L)"
+                    },
+                    {
+                      "id": 568,
+                      "defecto": "9.2.a.12.2 No existe ventilación o no está convenientemente ventilado el espacio de la maquinaria (G)"
+                    }
+                  ]
+                },
+                {
+                  "id": 161,
+                  "nombre": "Alumbrado en zona trabajo y espacio maquinaria. Toma corriente en zona trabajo",
+                  "codigo": "9.2.a.13",
+                  "comprobacionesId": 14,
+                  "defectosDetalle": [
+                    {
+                      "id": 569,
+                      "defecto": "9.2.a.13.1 Alumbrado en zona de trabajo/ espacio de maquinaria/panel maniobras emergencia y ensayos insuficiente/no existe (especificar) (L)"
+                    },
+                    {
+                      "id": 570,
+                      "defecto": "9.2.a.13.2 Alumbrado en zona de trabajo/ espacio de maquinaria/panel maniobras emergencia y ensayos insuficiente/no existe (especificar) (G)"
+                    },
+                    {
+                      "id": 571,
+                      "defecto": "9.2.a.13.3 No existe o no es reglamentaria la toma de corriente en la zona de trabajo (L)"
+                    }
+                  ]
+                },
+                {
+                  "id": 162,
+                  "nombre": "Gancho soporte cargas en espacio maquinaria",
+                  "codigo": "9.2.a.14",
+                  "comprobacionesId": 14,
+                  "defectosDetalle": [
+                    {
+                      "id": 572,
+                      "defecto": "9.2.a.14.1 Inexistencia o soportes no adecuados en el espacio de maquinaria con indicación de la carga máx. utilizable (L)"
+                    }
+                  ]
+                },
+                {
+                  "id": 163,
+                  "nombre": "Existencia, ubicación y características dispositivos adecuados precisos para realizar maniobras de emergencia y ensayos dinámicos desde el exterior del hueco",
+                  "codigo": "9.2.a.15",
+                  "comprobacionesId": 14,
+                  "defectosDetalle": [
+                    {
+                      "id": 573,
+                      "defecto": "9.2.a.15.1 Inexistencia de dispositivos de maniobra de emergencia para el mantenimiento (M)"
+                    },
+                    {
+                      "id": 574,
+                      "defecto": "9.2.a.15.2 Dispositivo/s de maniobra de emergencia incumple apartado (a especificar) (G)"
+                    },
+                    {
+                      "id": 575,
+                      "defecto": "9.2.a.15.3 Indicaciones de rescate para la maniobra de emergencia y uso de la llave de desenclavamiento de las puertas de piso inexistentes o incompletas (especificar) (L)"
+                    },
+                    {
+                      "id": 576,
+                      "defecto": "9.2.a.15.4 Indicaciones de rescate para la maniobra de emergencia y uso de la llave de desenclavamiento de las puertas de piso inexistentes o incompletas (especificar) (G)"
+                    },
+                    {
+                      "id": 577,
+                      "defecto": "9.2.a.15.5 Inexistencia o mal estado de la información de uso y advertencias del dispositivo de desbloqueo manual del freno (UNE-EN 81-20) (especificar) (L)"
+                    },
+                    {
+                      "id": 578,
+                      "defecto": "9.2.a.15.6 Inexistencia o mal estado de la información de uso y advertencias del dispositivo de desbloqueo manual del freno (UNE-EN 81-20) (especificar) (G)"
+                    }
+                  ]
+                },
+                {
+                  "id": 164,
+                  "nombre": "Existencia, características y actuación de la protección eléctrica adecuada al tipo de red eléctrica",
+                  "codigo": "9.2.a.16",
+                  "comprobacionesId": 14,
+                  "defectosDetalle": [
+                    {
+                      "id": 579,
+                      "defecto": "9.2.a.16.1 Magnetotérmico de fuerza/interruptor principal no bloqueable (L)"
+                    },
+                    {
+                      "id": 580,
+                      "defecto": "9.2.a.16.2 Protecciones eléctricas no adecuadas/no funcionan correctamente (especificar) (L)"
+                    },
+                    {
+                      "id": 581,
+                      "defecto": "9.2.a.16.3 Protecciones eléctricas no adecuadas/no funcionan correctamente (especificar) (G)"
+                    },
+                    {
+                      "id": 582,
+                      "defecto": "9.2.a.16.4 Protección diferencial no identificada y/o no accesible (especificar) (L)"
+                    }
+                    
+                  ]
+                },
+                {
+                  "id": 165,
+                  "nombre": "Estado general equipo eléctrico ascensor (protección partes activas, conexión a tierra, protección fallo o inversión de fase,.)",
+                  "codigo": "9.2.a.17",
+                  "comprobacionesId": 14,
+                  "defectosDetalle": [
+                    {
+                      "id": 583,
+                      "defecto": "9.2.a.17.1 Partes en tensión no protegidas adecuadamente en (especificar) (G)"
+                    },
+                    {
+                      "id": 584,
+                      "defecto": "9.2.a.17.2 Carece de puesta a tierra en: (especificar) (G)"
+                    },
+                    {
+                      "id": 585,
+                      "defecto": "9.2.a.17.3 Inexistencia del dispositivo de protección por fallo o inversión de fase o existencia de situación peligrosa en caso de cambio de fase. (especificar) (G)"
+                    },
+                    {
+                      "id": 586,
+                      "defecto": "9.2.a.17.4 Falta contactor de seguridad en motores de una velocidad (G)"
+                    },
+                    {
+                      "id": 587,
+                      "defecto": "9.2.a.17.5 Fusibles/relés/contactores/cableado/ ...(especificar):deteriorados /en mal estado (L)"
+                    },
+                    {
+                      "id": 588,
+                      "defecto": "9.2.a.17.6 Fusibles/relés/contactores/cableado/ ...(especificar):deteriorados /en mal estado (G)"
+                    },
+                    {
+                      "id": 589,
+                      "defecto": "9.2.a.17.7 Sistema de fijación al equipo de la protección de seguridad no adecuado en ...(especificar elemento) (L)"
+                    }
+                  ]
+                },
+                {
+                  "id": 166,
+                  "nombre": "Otros defectos",
+                  "codigo": "9.2.a.18",
+                  "comprobacionesId": 14,
+                  "defectosDetalle": [
+                    {
+                      "id": 590,
+                      "defecto": "9.2.a.18.1 Otros (leves) (L)"
+                    },
+                    {
+                      "id": 591,
+                      "defecto": "9.2.a.18.2 Otros (graves) (G)"
+                    },
+                    {
+                      "id": 592,
+                      "defecto": "9.2.a.18.3 Otros (muy graves) (M)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": 15,
+              "nombre": "Maquinaria fuera del hueco",
+              "codigo": "9.2.b" ,
+              "comprobacionesId": 13,
+              "comprobacionesDetalle": [
+                {
+                  "id": 167,
+                  "nombre": "Existencia y características armario conteniendo la maquinaria",
+                  "codigo": "9.2.b.1",
+                  "comprobacionesId": 15,
+                  "defectosDetalle": [
+                    {
+                      "id": 593,
+                      "defecto": "9.2.b.1.1 Inexistencia de armario de la maquinaria (G)"
+                    },
+                    {
+                      "id": 594,
+                      "defecto": "9.2.b.1.2 Inexistencia de armario de la maquinaria (M)"
+                    },
+                    {
+                      "id": 595,
+                      "defecto": "9.2.b.1.3 Existencia de instalaciones y/o equipos ajenos al ascensor en el armario de la maquinaria (L)"
+                    },
+                    {
+                      "id": 596,
+                      "defecto": "9.2.b.1.4 Existencia de aberturas no reglamentarias en el armario de la maquinaria (L)"
+                    },
+                    {
+                      "id": 597,
+                      "defecto": "9.2.b.1.5 Existencia de aberturas en el armario de la maquinaria, accesibles a personal no autorizado (G)"
+                    },
+                    {
+                      "id": 598,
+                      "defecto": "9.2.b.1.6 Puerta del armario de la maquinaria no reglamentaria (L)"
+                    },
+                    {
+                      "id": 599,
+                      "defecto": "9.2.b.1.7 No existe ventilación en el armario de maquinaria (L)"
+                    },
+                    {
+                      "id": 600,
+                      "defecto": "9.2.b.1.8 Alumbrado en el armario de la maquinaria, insuficiente o no existe (especificar) (L)"
+                    },
+                    {
+                      "id": 601,
+                      "defecto": "9.2.b.1.9 Alumbrado en el armario de la maquinaria, insuficiente o no existe (especificar) (G)"
+                    },
+                    {
+                      "id": 602,
+                      "defecto": "9.2.b.1.10 No existe o no es reglamentaria la toma de corriente, en el armario de la maquinaria (L)"
+                    },
+                    {
+                      "id": 603,
+                      "defecto": "9.2.b.1.11 No existen medios de acceso para la manipulación de equipos pesados (L)"
+                    }
+                  ]
+                },
+                {
+                  "id": 168,
+                  "nombre": "Características zona de trabajo frente al armario de la maquinaria",
+                  "codigo": "9.2.b.2",
+                  "comprobacionesId": 15,
+                  "defectosDetalle": [
+                    {
+                      "id": 604,
+                      "defecto": "9.2.b.2.1 Zona de trabajo frente al armario de la maquinaria, no reglamentaria (L)"
+                    }
+                  ]
+                },
+                {
+                  "id": 169,
+                  "nombre": "Existencia, ubicación y características dispositivos adecuados para realizar maniobras de emergencia y ensayos dinámicos desde el exterior del hueco, cuando el mantenimiento se realiza bien desde la cabina, desde el techo de la misma, desde el foso o desde una plataforma",
+                  "codigo": "9.2.b.3",
+                  "comprobacionesId": 15,
+                  "defectosDetalle": [
+                    {
+                      "id": 605,
+                      "defecto": "9.2.b.3.1 Inexistencia de dispositivos de maniobra de emergencia para el mantenimiento (M)"
+                    },
+                    {
+                      "id": 606,
+                      "defecto": "9.2.b.3.2 Dispositivo/s de maniobra de emergencia incumple apartado (a especificar) (G)"
+                    },
+                    {
+                      "id": 607,
+                      "defecto": "9.2.b.3.3 Indicaciones de rescate para la maniobra de emergencia y uso de la llave de desenclavamiento de las puertas de piso inexistentes o incompletas (especificar) (L)"
+                    },
+                    {
+                      "id": 608,
+                      "defecto": "9.2.b.3.4 Indicaciones de rescate para la maniobra de emergencia y uso de la llave de desenclavamiento de las puertas de piso inexistentes o incompletas (especificar) (G)"
+                    },
+                    {
+                      "id": 609,
+                      "defecto": "9.2.b.3.5 Inexistencia o mal estado de la información de uso y advertencias del dispositivo de desbloqueo manual del freno (UNE-EN 81-20) (especificar) (L)"
+                    },
+                    {
+                      "id": 610,
+                      "defecto": "9.2.b.3.6 Inexistencia o mal estado de la información de uso y advertencias del dispositivo de desbloqueo manual del freno (UNE-EN 81-20) (especificar) (G)"
+                    }
+                  ]
+                },
+                {
+                  "id": 170,
+                  "nombre": "Existencia, características y actuación de la protección eléctrica adecuada al tipo de red eléctrica",
+                  "codigo": "9.2.b.4",
+                  "comprobacionesId": 15,
+                  "defectosDetalle": [
+                    {
+                      "id": 611,
+                      "defecto": "9.2.b.4.1 Magnetotérmico de fuerza/interruptor principal no bloqueable (L)"
+                    },
+                    {
+                      "id": 612,
+                      "defecto": "9.2.b.4.2 Protecciones eléctricas no adecuadas/no funcionan correctamente (especificar) (L)"
+                    },
+                    {
+                      "id": 613,
+                      "defecto": "9.2.b.4.3 Protecciones eléctricas no adecuadas/no funcionan correctamente (especificar) (G)"
+                    },
+                    {
+                      "id": 614,
+                      "defecto": "9.2.b.4.4 Protección diferencial no identificada y/o no accesible (especificar) (L)"
+                    }
+                  ]
+                },
+                {
+                  "id": 171,
+                  "nombre": "Estado general equipo eléctrico ascensor (protección partes activas, conexión a tierra, protección fallo o inversión de fase,.)",
+                  "codigo": "9.2.b.5",
+                  "comprobacionesId": 15,
+                  "defectosDetalle": [
+                    {
+                      "id": 615,
+                      "defecto": "9.2.b.5.1 Partes en tensión no protegidas adecuadamente en (especificar) (G)"
+                    },
+                    {
+                      "id": 616,
+                      "defecto": "9.2.b.5.2 Carece de puesta a tierra en: (especificar) (G)"
+                    },
+                    {
+                      "id": 617,
+                      "defecto": "9.2.b.5.3 Inexistencia del dispositivo de protección por fallo o inversión de fase o existencia de situación peligrosa en caso de cambio de fase. (especificar) (G)"
+                    },
+                    {
+                      "id": 618,
+                      "defecto": "9.2.b.5.4 Falta contactor de seguridad en motores de una velocidad (G)"
+                    },
+                    {
+                      "id": 619,
+                      "defecto": "9.2.b.5.5 Fusibles/relés/contactores/cableado/ ...(especificar): deteriorados /en mal estado (L)"
+                    },
+                    {
+                      "id": 620,
+                      "defecto": "9.2.b.5.6 Fusibles/relés/contactores/cableado/ ...(especificar): deteriorados /en mal estado (G)"
+                    },
+                    {
+                      "id": 621,
+                      "defecto": "9.2.b.5.7 Sistema de fijación al equipo de la protección de seguridad no adecuado en ...(especificar elemento) (L)"
+                    }
+                  ]
+                },
+                {
+                  "id": 172,
+                  "nombre": "Otros defectos",
+                  "codigo": "9.2.b.6",
+                  "comprobacionesId": 15,
+                  "defectosDetalle": [
+                    {
+                      "id": 622,
+                      "defecto": "9.2.b.6.1 Otros (leves) (L)"
+                    },
+                    {
+                      "id": 623,
+                      "defecto": "9.2.b.6.2 Otros (graves) (G)"
+                    },
+                    {
+                      "id": 624,
+                      "defecto": "9.2.b.6.3 Otros (muy graves) (M)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "nombre": "Protección contra defectos eléctricos, mandos, prioridades",
+      "codigo": "10",
+      "parentId": null,
+      "comprobacionesDetalle": [
+        {
+          "id": 173,
+          "nombre": "Existencia y características conexión a tierra de masas metálicas accesibles (para cuarto de máquinas y poleas aplica 2.15)",
+          "codigo": "10.1",
+          "comprobacionesId": 16,
+          "defectosDetalle": [
+            {
+              "id": 625,
+              "defecto": "10.1.1 Características o instalaciones de puesta a tierra no reglamentarias (G)" 
+            },
+            {
+              "id": 626,
+              "defecto": "10.1.2 Identificación incorrecta de conductores (L)" 
+            },
+            {
+              "id": 627,
+              "defecto": "10.1.3 Conexiones defectuosas de los conductores de protección (G)" 
+            },
+            {
+              "id": 628,
+              "defecto": "10.1.4 Conexiones defectuosas de los conductores de protección (G)" 
+            }
+          ]
+        },
+        {
+          "id": 174,
+          "nombre": "Verificación parada ascensor por defecto a masa en conductor de circuitos de seguridad",
+          "codigo": "10.2",
+          "comprobacionesId": 16,
+          "defectosDetalle": [
+            {
+              "id": 629,
+              "defecto": "10.2.1 Defecto a tierra de un conductor activo de un circuito de seguridad, no provoca la parada del ascensor (G)" 
+            }
+          ]
+        },
+        {
+          "id": 175,
+          "nombre": "Verificación actuación de dispositivos eléctricos de seguridad varios: a) control trampilla emergencia en cabina, b) control tensión cables de compensación, c) dispositivo antirrebote sistema tensión cables de compensación, d) control medios maniobra manual de emergencia desmontables, e) control reducción velocidad en amortiguadores con carrera reducida, f) control tensión cable seguridad en A.H",
+          "codigo": "10.3",
+          "comprobacionesId": 16,
+          "defectosDetalle": [
+            {
+              "id": 630,
+              "defecto": "10.3.1 No existe o no funciona el dispositivo eléctrico de seguridad de... (especificar) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 176,
+          "nombre": "Características y funcionamiento maniobra eléctrica de emergencia",
+          "codigo": "10.4",
+          "comprobacionesId": 16,
+          "defectosDetalle": [
+            {
+              "id": 631,
+              "defecto": "10.4.1 Características inadecuadas de la maniobra eléctrica de emergencia (especificar) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 177,
+          "nombre": "Características y funcionamiento maniobra de puesta a nivel de carga",
+          "codigo": "10.5",
+          "comprobacionesId": 16,
+          "defectosDetalle": [
+            {
+              "id": 632,
+              "defecto": "10.5.1 Características inadecuadas de la maniobra de puesta a nivel de carga (especificar) (L)" 
+            },
+            {
+              "id": 633,
+              "defecto": "10.5.2 Características inadecuadas de la maniobra de puesta a nivel de carga (especificar) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 178,
+          "nombre": "Existencia, identificación y funcionamiento dispositivo petición de socorro de cabina",
+          "codigo": "10.6",
+          "comprobacionesId": 16,
+          "defectosDetalle": [
+            {
+              "id": 634,
+              "defecto": "10.6.1 Dispositivo de petición de socorro no accesible (G)" 
+            },
+            {
+              "id": 635,
+              "defecto": "10.6.2 Dispositivo de petición de socorro no reconocible o no reglamentario (especificar) (L)" 
+            },
+            {
+              "id": 636,
+              "defecto": "10.6.3 Dispositivo de petición de socorro no alimentado por fuente de emergencia (G)" 
+            },
+            {
+              "id": 637,
+              "defecto": "10.6.4 Dispositivo de petición de socorro con alarma no audible (G)" 
+            },
+            {
+              "id": 638,
+              "defecto": "10.6.5 Dispositivo de petición de socorro inexistente, o no establece comunicación bidireccional con el exterior (G)" 
+            },
+            {
+              "id": 639,
+              "defecto": "10.6.6 El dispositivo de petición de socorro no dispone de instrucciones de funcionamiento (L)" 
+            },
+            {
+              "id": 640,
+              "defecto": "10.6.7 El sistema de petición de socorro funciona con puertas abiertas en zona de planta o sin estar en avería (L)" 
+            },
+            {
+              "id": 641,
+              "defecto": "10.6.8 Dispositivo de petición de socorro no está identificado correctamente o no es accesible, conforme a la Norma UNE-EN 81-28 (L)" 
+            },
+            {
+              "id": 642,
+              "defecto": "10.6.9 Dispositivo de petición de socorro no está identificado correctamente o no es accesible, conforme a la Norma UNE-EN 81-28 (G)" 
+            },
+            {
+              "id": 643,
+              "defecto": "10.6.10 No se recibe señal audible del sistema de petición de socorro una vez que está activa la indicación en verde (G)" 
+            },
+            {
+              "id": 644,
+              "defecto": "10.6.11 El sistema de petición de socorro no establece comunicación bidireccional con el centro de rescate, conforme a la Norma UNE-EN 81-28 (G)" 
+            },
+            {
+              "id": 645,
+              "defecto": "10.6.12 Al actuar el sistema de petición de socorro no se identifica desde el centro de rescate el 11.G ascensor inspeccionado (G)" 
+            },
+            {
+              "id": 646,
+              "defecto": "10.6.13 El sistema de petición de socorro permite cortar la comunicación desde el interior de cabina (L)" 
+            },
+            {
+              "id": 647,
+              "defecto": "10.6.14 No funciona el sistema de petición de socorro, conforme a la Norma UNE-EN 81-28 (G)" 
+            },
+            {
+              "id": 648,
+              "defecto": "10.6.15 No existe sistema de petición de socorro, conforme a la Norma UNE-EN 81-28 (M)" 
+            }
+          ]
+        },
+        {
+          "id": 179,
+          "nombre": "Existencia y funcionamiento intercomunicador entre cabina y lugar maniobra de emergencia, cuando aplica",
+          "codigo": "10.7",
+          "comprobacionesId": 16,
+          "defectosDetalle": [
+            {
+              "id": 649,
+              "defecto": "10.7.1 Inexistencia o funcionamiento defectuoso de intercomunicador entre cabina y el lugar desde donde se realiza la maniobra de emergencia (G)" 
+            },
+            {
+              "id": 650,
+              "defecto": "10.7.2 Intercomunicador no alimentado desde fuente de emergencia (G)" 
+            }
+          ]
+        },
+        {
+          "id": 180,
+          "nombre": "Periodo retardo arranque, en cabina con puertas manuales",
+          "codigo": "10.8",
+          "comprobacionesId": 16,
+          "defectosDetalle": [
+            {
+              "id": 651,
+              "defecto": "10.8.1 No actúa correctamente el dispositivo de retardo en arranque cabina (L)" 
+            }
+          ]
+        },
+        {
+          "id": 181,
+          "nombre": "Prioridad mandos cabina respecto a los de pisos (o señalización indicación sentido próximo desplazamiento en maniobras colectivas)",
+          "codigo": "10.9",
+          "comprobacionesId": 16,
+          "defectosDetalle": [
+            {
+              "id": 652,
+              "defecto": "10.9.1 Los mandos de cabina no son prioritarios (para maniobras no registrables) (L)" 
+            },
+            {
+              "id": 653,
+              "defecto": "10.9.2 No existe/actúa la señal luminosa/acústica del sentido de marcha (para maniobras colectivas) (L)" 
+            }
+          ]
+        },
+        {
+          "id": 182,
+          "nombre": "Dispositivo para puentear cada una de las series de puertas",
+          "codigo": "10.10",
+          "comprobacionesId": 16,
+          "defectosDetalle": [
+            {
+              "id": 654,
+              "defecto": "10.10.1 En el panel de control o panel de emergencia y ensayos (solo ascensores conformes a la Norma UNE-EN 81-20) no existe o no funciona correctamente el dispositivo de puenteo de puertas de piso/cabina/contactos enclavamiento puertas para tareas de mantenimiento (especificar)(L)" 
+            }
+          ]
+        },
+        {
+          "id": 183,
+          "nombre": "Actuación del dispositivo anti-deriva de cabina (AH)",
+          "codigo": "10.11",
+          "comprobacionesId": 16,
+          "defectosDetalle": [
+            {
+              "id": 655,
+              "defecto": "10.11.1 Dispositivo antideriva no actúa correctamente (L)" 
+            },
+            {
+              "id": 656,
+              "defecto": "10.11.2 Faltan placas preceptivas en cabina y/o interruptor principal asociadas a la actuación del dispositivo eléctrico antideriva (especificar) (L)" 
+            }
+          ]
+        },
+        {
+          "id": 184,
+          "nombre": "Otros",
+          "codigo": "10.12",
+          "comprobacionesId": 16,
+          "defectosDetalle": [
+            {
+              "id": 657,
+              "defecto": "10.12.1 Otros (leves) (L)" 
+            },
+            {
+              "id": 658,
+              "defecto": "10.12.2 Otros (graves) (G)" 
+            },
+            {
+              "id": 659,
+              "defecto": "10.12.3 Otros (muy graves) (M)" 
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "nombre": "Ascensores con excepciones autorizadas, en los que se hayan realizado modificaciones importantes o que cumplan normativa particular",
+      "codigo": "11",
+      "parentId": null,
+      "comprobacionesDetalle": [
+        {
+          "id": 185,
+          "nombre": "Características particulares aplicables a los ascensores contra incendios según la Norma UNE-EN 87-72:2004",
+          "codigo": "11.1",
+          "comprobacionesId": 17,
+          "defectosDetalle": [
+            {
+              "id": 660,
+              "defecto": "11.1.1 El ascensor destinado a contraincendios no da servicio a todas las plantas del edificio (G)" 
+            },
+            {
+              "id": 661,
+              "defecto": "11.1.2 El ascensor destinado a contraincendios no da servicio a todas las plantas del edificio (M)" 
+            },
+            {
+              "id": 662,
+              "defecto": "11.1.3 El ascensor destinado a contraincendios no realiza el recorrido hasta la planta del nivel de acceso de los bomberos en menos de 60s (G)" 
+            },
+            {
+              "id": 663,
+              "defecto": "11.1.4 El ascensor destinado a contraincendios no realiza el recorrido hasta la planta del nivel de acceso de los bomberos en menos de 60s (M)" 
+            },
+            {
+              "id": 664,
+              "defecto": "11.1.5 El ascensor destinado a contraincendios, cuando se activa el mando de bomberos, no realiza las operaciones de maniobra conforme a la normativa (G)" 
+            },
+            {
+              "id": 665,
+              "defecto": "11.1.6 El ascensor destinado a contraincendios, cuando se activa el mando de bomberos, no realiza las operaciones de maniobra conforme a la normativa (M)" 
+            }
+          ]
+        },
+        {
+          "id": 186,
+          "nombre": "Otros defectos",
+          "codigo": "11.2",
+          "comprobacionesId": 17,
+          "defectosDetalle": [
+            {
+              "id": 666,
+              "defecto": "11.2.1 Otros (leves) (L)" 
+            },
+            {
+              "id": 667,
+              "defecto": "11.2.2 Otros (graves) (G)" 
+            },
+            {
+              "id": 668,
+              "defecto": "11.2.3 Otros (muy graves) (M)" 
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "nombre": "Documentación del ascensor",
+      "codigo": "12",
+      "parentId": null,
+      "comprobacionesDetalle": [
+        {
+          "id": 187,
+          "nombre": "Declaración de conformidad",
+          "codigo": "12.1",
+          "comprobacionesId": 18,
+          "defectosDetalle": [
+            {
+              "id": 669,
+              "defecto": "12.1.1 No se dispone del documento de la Declaración de conformidad (L)" 
+            },
+            {
+              "id": 670,
+              "defecto": "12.1.2 No se dispone del documento de la Declaración de conformidad (G)" 
+            },
+            {
+              "id": 671,
+              "defecto": "12.1.3 La Declaración de conformidad está incompleta o contiene errores (especificar) (L)" 
+            },
+            {
+              "id": 672,
+              "defecto": "12.1.4 La Declaración de conformidad está incompleta o contiene errores (especificar) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 188,
+          "nombre": "Determinación y cumplimiento de las medidas compensatorias",
+          "codigo": "12.2",
+          "comprobacionesId": 18,
+          "defectosDetalle": [
+            {
+              "id": 673,
+              "defecto": "12.2.1 El ascensor presenta desviaciones con la normativa con la que fue puesto en servicio y no existe constancia documental con las medidas compensatorias aplicadas (especificar) (G)" 
+            },
+            {
+              "id": 674,
+              "defecto": "12.2.2 El ascensor no cumple alguna de las medidas indicadas en el documento que reflejan las medidas compensatorias (especificar) (G)" 
+            },
+            {
+              "id": 675,
+              "defecto": "12.2.3 El ascensor no cumple alguna de las medidas indicadas en el documento que reflejan las medidas compensatorias (especificar) (M)" 
+            },
+            {
+              "id": 676,
+              "defecto": "12.2.4 El ascensor no cumple alguna de las medidas indicadas en el documento de modificaciones importantes (especificar) (G)" 
+            },
+            {
+              "id": 677,
+              "defecto": "12.2.5 El ascensor no cumple alguna de las medidas indicadas en el documento de modificaciones importantes (especificar) (M)" 
+            },
+            {
+              "id": 678,
+              "defecto": "12.2.6 El ascensor presenta modificaciones importantes y no reflejadas en el registro de mantenimiento (especificar) (G)" 
+            },
+            {
+              "id": 679,
+              "defecto": "12.2.7 No se justifica la aprobación o reconocimiento de la Administración al uso de la Norma UNE-EN 81-21o medidas alternativas ante la existencia de espacios de seguridad reducidos en edificios existentes (G)" 
+            }
+          ]
+        },
+        {
+          "id": 189,
+          "nombre": "Existencia de manual de instrucciones para pruebas y ensayos",
+          "codigo": "12.3",
+          "comprobacionesId": 18,
+          "defectosDetalle": [
+            {
+              "id": 680,
+              "defecto": "12.3.1 No se aporta el Manual de instrucciones (especificar) (G)" 
+            },
+            {
+              "id": 681,
+              "defecto": "12.3.2 La información disponible en el Manual de instrucciones no es completa (especificar) (L)" 
+            },
+            {
+              "id": 682,
+              "defecto": "12.3.3 La información disponible en el Manual de instrucciones no es completa (especificar) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 190,
+          "nombre": "Existencia y cumplimentación de los registros de mantenimiento",
+          "codigo": "12.4",
+          "comprobacionesId": 18,
+          "defectosDetalle": [
+            {
+              "id": 683,
+              "defecto": "12.4.1 No existe o no se evidencia registro de mantenimiento (L)" 
+            },
+            {
+              "id": 684,
+              "defecto": "12.4.2 No existe o no se evidencia registro de mantenimiento (G)" 
+            },
+            {
+              "id": 685,
+              "defecto": "12.4.3 Registro de mantenimiento sin actualizar (especificar) (L)" 
+            }
+          ]
+        },
+        {
+          "id": 191,
+          "nombre": "Existencia de certificado de inspección periódica anterior",
+          "codigo": "12.5",
+          "comprobacionesId": 18,
+          "defectosDetalle": [
+            {
+              "id": 686,
+              "defecto": "12.5.1 No existe o no se evidencia el último certificado de inspección (G)" 
+            }
+          ]
+        },
+        {
+          "id": 192,
+          "nombre": "Ficha técnica de la instalación (sólo en inspecciones iniciales)",
+          "codigo": "12.6",
+          "comprobacionesId": 18,
+          "defectosDetalle": [
+            {
+              "id": 687,
+              "defecto": "12.6.1 Existen diferencias entre las características indicadas en la ficha técnica y las comprobadas en la instalación. (especificar) (G)" 
+            }
+          ]
+        },
+        {
+          "id": 193,
+          "nombre": "Otros defectos",
+          "codigo": "12.7",
+          "comprobacionesId": 18,
+          "defectosDetalle": [
+            {
+              "id": 688,
+              "defecto": "12.7.1 Otros (leves) (L)" 
+            },
+            {
+              "id": 689,
+              "defecto": "12.7.2 Otros (graves) (G)" 
+            },
+            {
+              "id": 690,
+              "defecto": "12.7.3 Otros (muy graves) (M)" 
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
